@@ -2,7 +2,7 @@
 
 ![Kottev logo](http://kottev.co.il/wp-content/uploads/2017/01/logoooo.png)
 
-Hostel Harmony is a Software Engineering project for the Kottev Hostel in Jerusalem, Israel. The hostel is part of the [Kottev](http://kottev.co.il/) organization.
+Hostel Harmony is a Software Engineering project for the Kottev Hostel in Jerusalem, Israel. The hostel is part of the [Kottev](http://kottev.co.il/) company.
 
 The base requirements are to enable internal synchronization and collaboration on a base of shared calendar, user and resources management. Resources include personnel, residents, flats, shared rooms, occupational therapists and others. The users are on both sides of the plane - residents/patients and staff/personnel.
 

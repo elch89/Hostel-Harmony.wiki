@@ -22,4 +22,3 @@ We discuss development at:
 * Our [Gitter Chat](https://gitter.im/Hostel-Harmony/Lobby) 
 * Whatsapp group that related to the project
 * Weekly team meetings
-* Phone calls with each other

@@ -16,3 +16,10 @@ The team has high variance. It includes:
 
 ## Our customer
 Our customer is Kottev Hostel in Jerusalem ([site](http://kottev.co.il/)). In this hostel people with mental disorders live their lives by working, participating in social events, and are given relevant treatments, such as occupational therapy.
+
+## Team Communication
+We discuss development at: 
+* Our [Gitter Chat](https://gitter.im/Hostel-Harmony/Lobby) 
+* Whatsapp group that related to the project
+* Weekly team meetings
+* Phone calls with each other

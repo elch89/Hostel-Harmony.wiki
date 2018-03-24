@@ -5,6 +5,7 @@
 * [Online SMS API](https://www.textlocal.com/integrations/api/) (just an example)
 * [Firebase](https://console.firebase.google.com/) or [Heroku](https://www.heroku.com/)
 * [Visual Studio Code](https://code.visualstudio.com/)
+* [Git/GitHub](https://github.com/)
 
 ## Description _(preliminary)_
 We need to develop a tool that will enable the customer synchronize operations, resources, and personnel. The application should be available with full interface on a PC through web browser, and on a mobile with limited functionality.

@@ -9,14 +9,14 @@
 
 ## Description _(preliminary)_
 We need to develop a tool that will enable the customer synchronize operations, resources, and personnel. The application should be available with full interface on a PC through web browser, and on a mobile with limited functionality.
-### The main parts should include:
-* User management
-* Resource management
-* Configuration/Settings
-* Calendar operations
-* Business Logic
-* UI
-#### User management
+### Main parts should be:
+1. User management
+2. Resource management
+3. Configuration/Settings
+4. Calendar operations
+5. Business Logic
+6. UI
+#### 1. User management
 Collect and store user-specific information, like:
 * Username
 * Real name
@@ -27,28 +27,28 @@ Collect and store user-specific information, like:
 * User-specific data (like flat allocation, treatments, special personal information)
 * Communication details (phone number, uses Google Calendar or not, SMS preferences)
 * General settings overrides (user-specific)
-#### Resource management
+#### 2. Resource management
 Collect and store resource information, like:
 * Flats with additional flat-specific information, if any
 * Treatment rooms
 * Public locations
-#### Configuration/Settings
+#### 3. Configuration/Settings
 All kinds of general system-wide settings, like:
 * Web interface disconnect timeout
 * SMS preferences
 * Gmail preferences
 * Notification times
 * Synchronization settings
-#### Calendar operations
+#### 4. Calendar operations
 A framework for syncing events with Google Calendar API, responsible for:
 * Assigning events for users
 * Managing Goggle Calendar API
 * Identifying overlapping events
-#### Business Logic
+#### 5. Business Logic
 * Communicating new events with relevant caregiver or staff member
 * Sending SMS with event notifications
 * Managing the resources and personnel
-#### UI
+#### 6. UI
 Communicating with the users:
 * PC web interface for complete configuration and operations
 * Mobile web interface for basic operations

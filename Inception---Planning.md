@@ -55,11 +55,14 @@ Communicating with the users:
 * Mobile web interface for basic operations
 
 ## Risk management _(preliminary)_
-* Check and understand Google Calendar API
-* See if online SMS services are usable, and whether they're free (optional)
-* Team members reassigned, resulting less programming resources and setback in project planning
-* Customer expectations not reached, or over expectations
-* Problems with setting up team meeting or client meetings
+|    #Risk        |   #Contingency plan   |
+|-----------------|-----------------------|
+|Understand Google Calendar API| further research online|
+|Online usable SMS services that are free| Is optional, further research needed- low risk| 
+|Team members reassigned, resulting less programming resources and setback in project planning| high- try to recover quickly|
+|Customer expectations not reached, or over expectations| Make expectations clear with client|
+|Problems with setting up team meeting or client meetings | set up a weekly schedule|
+|Team member is not available for a long time | Try and keep some sort of communication with member|
 
 ## Coding conventions
 TBD

@@ -42,6 +42,7 @@ All kinds of general system-wide settings, like:
 #### 4. Calendar operations
 A framework for syncing events with Google Calendar API, responsible for:
 * Assigning events for users
+* Using google docs to enter event
 * Managing Goggle Calendar API
 * Identifying overlapping events
 #### 5. Business Logic
@@ -55,10 +56,13 @@ Communicating with the users:
 
 ## Risk management _(preliminary)_
 * Check and understand Google Calendar API
-* See if online SMS services are usable, and whether they're free
+* See if online SMS services are usable, and whether they're free (optional)
+* Team members reassigned, resulting less programming resources and setback in project planning
+* Customer expectations not reached, or over expectations
+* Problems with setting up team meeting or client meetings
 
 ## Coding conventions
 TBD
 
 ## Initial diagram
-![Project diagram](https://github.com/l-0-l/Hostel-Harmony/raw/master/SE_project_diagram.png)
+![Project diagram](https://github.com/elchi28/Hostel-Harmony/raw/master/SE_project_diagram.png)

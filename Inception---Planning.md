@@ -55,7 +55,7 @@ Communicating with the users:
 * Mobile web interface for basic operations
 
 ## Risk management _(preliminary)_
-|    #Risk        |   #Contingency plan   |
+|    Risk        |   Contingency plan   |
 |-----------------|-----------------------|
 |Understand Google Calendar API| further research online|
 |Online usable SMS services that are free| Is optional, further research needed- low risk| 

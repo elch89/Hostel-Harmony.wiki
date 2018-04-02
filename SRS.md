@@ -5,13 +5,37 @@
 # Table of Contents
 1.  Introduction------------------------------------------------------------------------------	5
 
-1.1  Purpose----------------------------------------------------------------------------------	5
+ 1.1  Purpose----------------------------------------------------------------------------------	5
 
-1.2  Scope------------------------------------------------------------------------------------	5
+ 1.2  Scope------------------------------------------------------------------------------------	5
 
-1.3  Glossary---------------------------------------------------------------------------------	5
+ 1.3  Glossary---------------------------------------------------------------------------------	5
 
-1.4  Overview---------------------------------------------------------------------------------   5
+ 1.4  Overview---------------------------------------------------------------------------------   5
+
+2. Use cases-----------------------------------------------------------------------------------  6
+
+ 2.1 Actor & Stakeholder Table------------------------------------------------------------------   6
+
+ 2.2 Main Use-case Diagram----------------------------------------------------------------------   7
+
+ 2.3 UC1----------------------------------------------------------------------------------------   8
+
+ 2.4 UC2-----------------------------------------------------------------------------------------   8
+
+3.  User Stories--------------------------------------------------------------------------------   9
+
+4. Other / Non-functioanl Requirements------------------------------------------------------------  10
+ 
+ 4.1 Environmental Requirements-------------------------------------------------------------------- 10
+ 
+ 4.2 Hardware Requirements--------------------------------------------------------------------------10
+ 
+ 4.3 Additional Requirements------------------------------------------------------------------------10
+
+5. User Interface Prototype--------------------------------------------------------------------------11
+
+6. Requirements Table (optional)----------------------------------------------------------------------12
 
 ### Prototype & Risk Status
 Prototype not built yet, due to delay in meeting client. 
@@ -22,7 +46,7 @@ Risk status unchanged
 
 ## Introduction
 ### Goal
-TBD is a web application with a main goal of synchronizing meeting and schedules for hostel kotebs residents. 
+TBD is a web application with the main goal of synchronizing meeting and schedules for hostel kotebs residents. 
 The app will have a clear separation between staff members and residents (about 30 people).
 Will use a google calendar API, for assigning schedule. And a **-similar-** interface to google FORMS will be made by team members, where residents will fill in details of meetings and appointments. note: Will be adjusted to residents abilities, and characteristics will be decided in further project reviews.
 Another functionality to be added is alerting residents of coming up appointment, platform used will be decided in future project reviews / SRS review.  
@@ -62,7 +86,14 @@ Will allow a better understanding of the system.
 UI will be decided according to next the sections in the SRS.
 
 ## Use cases
-### Actor & Stakeholer Table
+### Actor & Stakeholder Table
+||  Actor  |      Goals        |
+|-|---------|-------------------|
+|1|    |              |
+|2|    |              |
+|...|    |              |
+|..|  **Stakeholders**  |              |
+|..|    |              |
 ### Main Use-case Diagram
 ### UC1
 ### UC2

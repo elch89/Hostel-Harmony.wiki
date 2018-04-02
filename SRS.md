@@ -48,7 +48,7 @@ Risk status unchanged
 ### Goal
 TBD is a web application with the main goal of synchronizing meeting and schedules for hostel kotebs residents. 
 The app will have a clear separation between staff members and residents (about 30 people).
-Will use a google calendar API, for assigning schedule. And a **-similar-** interface to google FORMS will be made by team members, where residents will fill in details of meetings and appointments. note: Will be adjusted to residents abilities, and characteristics will be decided in further project reviews.
+Will use a google calendar API, for assigning schedule. And a **-similar-** interface to google FORMS will be implemented by team members, where residents will fill in details of meetings and appointments. note: Will be adjusted to residents abilities or needs, and characteristics will be decided in further project reviews.
 Another functionality to be added is alerting residents of coming up appointment, platform used will be decided in future project reviews / SRS review.  
 The environment of work is smartphones and PC's, or what ever platform that fits the environment of web applications.
 

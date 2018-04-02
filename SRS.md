@@ -1,7 +1,7 @@
 # SRS - Software Requirements Specification
 _-- Preliminary --_
 |Project name:  |#TBD|
-|Team: |elchi28|
+|Team: | [elchi28](https://github.com/elchi28),[AlonSchwartz](https://github.com/AlonSchwartz),[amitJas](https://github.com/amitJas),[wisamsalame1](https://github.com/wisamsalame1)|
 # Table of Contents
 1.  Introduction------------------------------------------------------------------------------	5
 

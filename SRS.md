@@ -1,7 +1,7 @@
 # SRS - Software Requirements Specification
-|Project name:  |#TBD|
+|Project name:  |TBD|
 |----------|-----------|
-|Team: | [elchi28](https://github.com/elchi28),[AlonSchwartz](https://github.com/AlonSchwartz),[amitJas](https://github.com/amitJas),[wisamsalame1](https://github.com/wisamsalame1)|
+|Team: | [elchi28](https://github.com/elchi28),  [AlonSchwartz](https://github.com/AlonSchwartz),  [amitJas](https://github.com/amitJas),  [wisamsalame1](https://github.com/wisamsalame1)|
 # Table of Contents
 1.  Introduction------------------------------------------------------------------------------	5
 
@@ -14,16 +14,52 @@
 1.4  Overview---------------------------------------------------------------------------------   5
 
 ### Prototype & Risk Status
-### [SRS-Review-Summary](https://github.com/elchi28/Hostel-Harmony/wiki/SRS-Review-Summary)
+Prototype not built yet, due to delay in meeting client. 
 
-## Optional: SRS External Document:
-TBD
+Risk status unchanged
+
+### [SRS-Review-Summary](https://github.com/elchi28/Hostel-Harmony/wiki/SRS-Review-Summary)
 
 ## Introduction
 ### Goal
+TBD is a web application with a main goal of synchronizing meeting and schedules for hostel kotebs residents. 
+The app will have a clear separation between staff members and residents (about 30 people).
+Will use a google calendar API, for assigning schedule. And a **-similar-** interface to google FORMS will be made by team members, where residents will fill in details of meetings and appointments. note: Will be adjusted to residents abilities, and characteristics will be decided in further project reviews.
+Another functionality to be added is alerting residents of coming up appointment, platform used will be decided in future project reviews / SRS review.  
+The environment of work is smartphones and PC's, or what ever platform that fits the environment of web applications.
+
+TBD is presented to solve synchronization of residents requests for meetings or medical appointments, providing assurance that meetings do not collide with one and other. It is important to understand that the system does not provide assurance that all appointments made by residents will be when the users want them to happen, here is where the staff members are part of the decision making.
+Requests will be pending to staff approval.
+
+A similar product that provides services is googles different provided services that fill the same goals.
+This product will be more accessible to the hostels resident, and will provide a more unified way of schedule synchronizing and use an efficient way of alerting residents about schedule.
+Documentation will be provided according to course specifications, and on lower level will be provided to the client. 
+  
 ### Scope
+_**System includes:**_
+* The TBD web app
+* Implementation team
+* Users- staff and residents 
+* Client- staff member
+
+_**System features:**_
+
+Using existing interface such as calendar API and a similar app to google docs implemented by team, provides proper synchronizing and hopefully a fail proof system due to build similar to existing reliable apps.
+
+Different levels of program interface according to users role in the organization.  
+
 ### Glossary
+
+**_User-_** Staff members and hostel kotab residents
+
+**_Client-_** A staff member
+
+...
+
 ### Overview
+Use cases will be provided, and system functional / none functional specifications and requirements.
+Will allow a better understanding of the system.
+UI will be decided according to next the sections in the SRS.
 
 ## Use cases
 ### Actor & Stakeholer Table

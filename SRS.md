@@ -103,17 +103,17 @@ UI will be decided according to next the sections in the SRS.
 |  Subject |   Description        |
 |---------|-------------------|
 | Scenario Name | Manage Requests |
-|  Main Actor  |  |
-| Goal	||
-| Scope	||
-| Description||
-| Trigger	||
-|Prerequisites ||
-| Successful Completion Conditions||
-|Failure End Conditions	 ||
-| Scenario Major Success||
-|Extensions (errors) ||
-| Alternative Scenario | |
+|  Main Actor  | Staff Member |
+| Goal	| Accept or Deny residents requests|
+| Scope	| Staff Members, Calendar, Database|
+| Description| A Staff member will be able to Accept or Deny residents requests |
+| Trigger| Staff member entered to  "Manage Requests" section |
+|Prerequisites | Staff member entered the web app |
+| Successful Completion Conditions| Resident got a response for his request |
+|Failure End Conditions| Resident did not got a response although staff members accepted/rejected his request |
+| Scenario Major Success| 1) Staff member presses "View all requests". <br> 2) selects one of the requests. <br> 3) approves or rejects the requests <br> 4) The resident gets a response for his request |
+|Extensions (errors) | Connection issues while viewing requests OR auto-schedule of a meeting failed |
+| Alternative Scenario |1) Staff member looks at the backup file for unanswered requests <br> 2) Schedule a meeting manually|
 
 ### UC2
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC2.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC2.PNG" width="672" height="472" />

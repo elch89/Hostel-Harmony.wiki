@@ -25,17 +25,14 @@
 
 3.  User Stories--------------------------------------------------------------------------------   9
 
-4. Other / Non-functioanl Requirements---------------------------------------------------------- 10
+4. Functional System Requirement---------------------------------------------------------- 10
  
- 4.1 Environmental Requirements------------------------------------------------------------------ 10
+ 4.1 Non-functioanl System Requirements--------------------------------------------------------------- 10
  
- 4.2 Hardware Requirements------------------------------------------------------------------------10
+ 4.2 Security Requirements------------------------------------------------------------------------10
  
- 4.3 Additional Requirements----------------------------------------------------------------------10
-
 5. User Interface Prototype------------------------------------------------------------------------11
 
-6. Requirements Table (optional)----------------------------------------------------------------------12
 
 ### Prototype & Risk Status
 Prototype not built yet, due to delay in meeting client. 
@@ -141,12 +138,53 @@ UI will be decided according to next the sections in the SRS.
 |2| Managing Requests  | As a Staff Member, I would like to have a message about concurrent events, so I won't approve a meeting that overlaps a different one
 |3|  Submit a Request  |  As a Resident, I would like to submit a request at the easiest way possible, so I could have more time for my therapies       |
 
+##System Requirement Specification
 
-## Other / Non-functioanl Requirements
-### Environmental Requirements
-### Hardware Requirements
-### Additional Requirements
+#Functional System Requirement:
+
+-Administrator module
+-User Module
+- Hostel Module
+- Registration Module
+
+The functionality of each module is as follows:
+
+ Administrator module:
+1. Allot different resident to the different hostels.
+2. Control the status of the fee payment.
+3. Edit the details of the resident & modify the resident records
+
+
+User Module:
+1. It allows the different users to access the registration forms.
+2. He can view the resident administration division of the different
+hostels and also view the notice boards
+
+ Hostel Module:
+At the end of the treatment they will be evacuated to the next resident.
+is required for the administrator to remove their records from the database tables.
+
+Registration Module:
+This section provides a form to the resident which can be filled by him ,and a copy of the filled page can be taken in the printed form. 
+
+
+#Non-functioanl Requirements
+
+
+1) The database shall be able to accommodate a thousand record to store.
+2) The software shall support use of multiple users at a time.
+3) There are no other specific performance requirements that will
+affect development
+
+##Security Requirements:
+
+Some of the factors that are identified to protect the software from
+accidental or malicious access, use, modification, destruction, or
+disclosure are described below. Keep specific log or history data sets
+1) Assign certain functions to different modules
+2) Restrict communications between some areas of the program
+3) Check data integrity for critical variables
+
 
 ## User Interface Prototype
 
-## Requirements Table (optional)

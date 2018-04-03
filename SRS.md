@@ -142,8 +142,8 @@ UI will be decided according to next the sections in the SRS.
 
 #Functional System Requirement:
 
--Administrator module
--User Module
+- Administrator module
+- User Module
 - Hostel Module
 - Registration Module
 

@@ -25,9 +25,9 @@
 
 3.  User Stories--------------------------------------------------------------------------------   9
 
-4. Functional System Requirement---------------------------------------------------------- 10
+4. Functional Requirement---------------------------------------------------------- 10
  
- 4.1 Non-functioanl System Requirements--------------------------------------------------------------- 10
+ 4.1 Non-functioanl Requirements--------------------------------------------------------------- 10
  
  4.2 Security Requirements------------------------------------------------------------------------10
  
@@ -140,7 +140,7 @@ UI will be decided according to next the sections in the SRS.
 
 ## System Requirement Specification
 
-## Functional System Requirement:
+## Functional Requirement:
 
 - Administrator module
 - User Module

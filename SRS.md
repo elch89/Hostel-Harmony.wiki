@@ -171,7 +171,7 @@ This section provides a form to the resident which can be filled by him ,and a c
 ## Non-functioanl Requirements
 
 
-1) The database shall be able to accommodate a thousand record to store.
+1) The database shall be able to accommodate a 10 record to store.
 2) The software shall support use of multiple users at a time.
 3) There are no other specific performance requirements that will
 affect development

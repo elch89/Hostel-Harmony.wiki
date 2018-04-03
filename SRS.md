@@ -99,6 +99,7 @@ UI will be decided according to next the sections in the SRS.
 
 ### UC1
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC1.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC1.PNG" width="672" height="472" />
+
 ### UC2
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC2.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC2.PNG" width="672" height="472" />
 

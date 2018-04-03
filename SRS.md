@@ -112,6 +112,7 @@ UI will be decided according to next the sections in the SRS.
 |Failure End Conditions	 ||
 | Scenario Major Success||
 |Extensions (errors) ||
+| Alternative Scenario | |
 
 ### UC2
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC2.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC2.PNG" width="672" height="472" />
@@ -119,15 +120,16 @@ UI will be decided according to next the sections in the SRS.
 |  Subject |   Description        |
 |---------|-------------------|
 |  Main Actor  |  |
-| Goal	||
-| Scope	||
-| Description||
-| Trigger	||
-|Prerequisites ||
-| Successful Completion Conditions||
-|Failure End Conditions	 ||
-| Scenario Major Success||
-|Extensions (errors) ||
+| Goal	| |
+| Scope	| |
+| Description| |
+| Trigger	| |
+|Prerequisites | |
+| Successful Completion Conditions| |
+|Failure End Conditions	 | |
+| Scenario Major Success| |
+|Extensions (errors) | |
+| Alternative Scenario | |
 
 ## User Stories
 ||  User Story  |      Short Description        |

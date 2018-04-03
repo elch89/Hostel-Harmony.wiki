@@ -138,9 +138,9 @@ UI will be decided according to next the sections in the SRS.
 |2| Managing Requests  | As a Staff Member, I would like to have a message about concurrent events, so I won't approve a meeting that overlaps a different one
 |3|  Submit a Request  |  As a Resident, I would like to submit a request at the easiest way possible, so I could have more time for my therapies       |
 
-##System Requirement Specification
+## System Requirement Specification
 
-#Functional System Requirement:
+## Functional System Requirement:
 
 - Administrator module
 - User Module

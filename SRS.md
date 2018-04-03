@@ -102,35 +102,32 @@ UI will be decided according to next the sections in the SRS.
 
 |  Subject |   Description        |
 |---------|-------------------|
-|  Main Actor  |  
-| |
-| |
-| |
-| |
-| |
-| |
-
-Scenario Name	Setting Up Reminders
-Main Actor	Patient
-Goal	Set up reminders regarding future checkups
-Scope	Current Session, Calendar
-Description	A patient will be able to set up reminders regarding future checkups for better time management and preventing the possibility of forgetting
-Trigger	Setting up reminder
-Prerequisites	None
-Successful completion conditions	Reminder successfully created
-Failure end conditions	Reminder failed to be created
-Scenario major success	
-User presses "Set Reminder" button
-Fills all of the required parameters
-Confirms reminder
-Reminder created successfully
-Extensions ( errors )	Connection problem with calendar ap
-
-
-
+|  Main Actor  |  |
+| Goal	||
+| Scope	||
+| Description||
+| Trigger	||
+|Prerequisites ||
+| Successful Completion Conditions||
+|Failure End Conditions	 ||
+| Scenario Major Success||
+|Extensions (errors) ||
 
 ### UC2
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC2.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC2.PNG" width="672" height="472" />
+
+|  Subject |   Description        |
+|---------|-------------------|
+|  Main Actor  |  |
+| Goal	||
+| Scope	||
+| Description||
+| Trigger	||
+|Prerequisites ||
+| Successful Completion Conditions||
+|Failure End Conditions	 ||
+| Scenario Major Success||
+|Extensions (errors) ||
 
 ## User Stories
 ||  User Story  |      Short Description        |

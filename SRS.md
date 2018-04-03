@@ -102,6 +102,7 @@ UI will be decided according to next the sections in the SRS.
 
 |  Subject |   Description        |
 |---------|-------------------|
+| Scenario Name | Manage Requests |
 |  Main Actor  |  |
 | Goal	||
 | Scope	||
@@ -119,6 +120,7 @@ UI will be decided according to next the sections in the SRS.
 
 |  Subject |   Description        |
 |---------|-------------------|
+| Scenario Name | Submit a Request|
 |  Main Actor  |  |
 | Goal	| |
 | Scope	| |

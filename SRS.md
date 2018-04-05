@@ -43,7 +43,7 @@ Risk status unchanged
 
 ## Introduction
 ### Goal
-TBD is a web application with the main goal of synchronizing meeting and schedules for hostel kotebs residents. 
+TBD is a web application with the main goal of synchronizing meeting and schedules for Hostel Kotteb residents. 
 The app will have a clear separation between staff members and residents (about 30 people).
 Will use a google calendar API, for assigning schedule. And a **-similar-** interface to google FORMS will be implemented by team members, where residents will fill in details of meetings and appointments. note: Will be adjusted to residents abilities or needs, and characteristics will be decided in further project reviews.
 Another functionality to be added is alerting residents of coming up appointment, platform used will be decided in future project reviews / SRS review.  
@@ -63,7 +63,7 @@ _**System includes:**_
 * Users- staff and residents 
 * Client- staff member
 
-_**System features:**_
+_**Features:**_
 
 Using existing interface such as calendar API and a similar app to google docs implemented by team, provides proper synchronizing and hopefully a fail proof system due to build similar to existing reliable apps.
 
@@ -71,7 +71,7 @@ Different levels of program interface according to users role in the organizatio
 
 ### Glossary
 
-**_User-_** Staff members and hostel kotab residents
+**_User-_** Staff members and Hostel Kotteb residents
 
 **_Client-_** A staff member
 
@@ -80,17 +80,17 @@ Different levels of program interface according to users role in the organizatio
 ### Overview
 Use cases will be provided, and system functional / none functional specifications and requirements.
 Will allow a better understanding of the system.
-UI will be decided according to next the sections in the SRS.
+UI will be decided according to next the sections in the SRS, and customer review.
 
 ## Use cases
 ### Actor & Stakeholder Table
 ||  Actor  |      Goals        |
 |-|---------|-------------------|
-|1|    |              |
-|2|    |              |
-|...|    |              |
-|..|  **Stakeholders**  |              |
-|..|    |              |
+|1|  Resident  |Submits meetings/ appointments requests  |
+|2|  Staff member  |Authorized to Accept or Deny residents requests   |
+|3| Data base |Keep record of requests entered              |
+|4| Google calendar   |An API for managing schedules of residents       |
+||Stakeholders |Team of programmers working on SE course|
 ### Main Use-case Diagram
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/MainUC.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/MainUC.PNG" width="672" height="472" />
 

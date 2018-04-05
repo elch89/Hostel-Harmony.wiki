@@ -71,9 +71,9 @@ Different levels of program interface according to users role in the organizatio
 
 ### Glossary
 
-**_User-_** Staff members and Hostel Kotteb residents
+**_User-_** Staff members and Hostel Kottev residents
 
-**_Client-_** A staff member
+**_Client-_** Hostel Kottev's specific representative
 
 ...
 
@@ -134,7 +134,7 @@ UI will be decided according to next the sections in the SRS, and customer revie
 ## User Stories
 ||  User Story  |      Short Description        |
 |-|---------|-------------------|
-|1|  Viewing Requests  |  As a Staff Member, I would like view all request in one place so I could manage them more efficiently            |
+|1|  Viewing Requests  |  As a Staff Member, I would like to view all request in one place so I could manage them more efficiently            |
 |2| Managing Requests  | As a Staff Member, I would like to have a message about concurrent events, so I won't approve a meeting that overlaps a different one
 |3|  Submit a Request  |  As a Resident, I would like to submit a request at the easiest way possible, so I could have more time for my therapies       |
 

@@ -151,15 +151,12 @@ UI will be decided according to next the sections in the SRS, and customer revie
 The functionality of each module is as follows:
 
  ## Administrator module:
-1. Allot different resident to the different hostels.
-2. Control the status of the fee payment.
+1. He can view the resident administration division of the different hostels and also view the notice boards
 3. Edit the details of the resident & modify the resident records
 
 
 ## User Module
 1. It allows the different users to access the registration forms.
-2. He can view the resident administration division of the different
-hostels and also view the notice boards
 
 ## Hostel Module
 At the end of the treatment they will be evacuated to the next resident.

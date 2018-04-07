@@ -151,7 +151,7 @@ UI will be decided according to next the sections in the SRS, and customer revie
 The functionality of each module is as follows:
 
  ## Administrator module:
-1. He can view the resident administration division of the different hostels and also view the notice boards
+1. He can view the resident administration division of the different hostel and also view the notice boards
 3. Edit the details of the resident & modify the resident records
 
 

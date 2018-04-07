@@ -65,7 +65,7 @@ _**System includes:**_
 
 _**Features:**_
 
-Using existing interface such as calendar API and a similar app to google docs implemented by team, provides proper synchronizing and hopefully a fail proof system due to build similar to existing reliable apps.
+Using existing interface such as calendar API and a similar interface to google forms implemented by team, provides proper synchronizing and hopefully a fail proof system due to build similar to existing reliable apps.
 
 Different levels of program interface according to users role in the organization.  
 

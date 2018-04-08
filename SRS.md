@@ -1,5 +1,5 @@
 # SRS - Software Requirements Specification
-|Project name:  |TBD|
+|Project name:  |Hostel Harmony|
 |----------|-----------|
 |Team: | [elchi28](https://github.com/elchi28),  [AlonSchwartz](https://github.com/AlonSchwartz),  [amitJas](https://github.com/amitJas),  [wisamsalame1](https://github.com/wisamsalame1)|
 # Table of Contents
@@ -43,13 +43,13 @@ Risk status unchanged
 
 ## Introduction
 ### Goal
-TBD is a web application with the main goal of synchronizing meeting and schedules for Hostel Kotteb residents. 
+Hostel Harmony is a web application with the main goal of synchronizing meeting and schedules for Hostel Kotteb residents. 
 The app will have a clear separation between staff members and residents (about 30 people).
 Will use a google calendar API, for assigning schedule. And a **-similar-** interface to google FORMS will be implemented by team members, where residents will fill in details of meetings and appointments. note: Will be adjusted to residents abilities or needs, and characteristics will be decided in further project reviews.
 Another functionality to be added is alerting residents of coming up appointment, platform used will be decided in future project reviews / SRS review.  
 The environment of work is smartphones and PC's, or what ever platform that fits the environment of web applications.
 
-TBD is presented to solve synchronization of residents requests for meetings or medical appointments, providing assurance that meetings do not collide with one and other. It is important to understand that the system does not provide assurance that all appointments made by residents will be when the users want them to happen, here is where the staff members are part of the decision making.
+Hostel Harmony is presented to solve synchronization of residents requests for meetings or medical appointments, providing assurance that meetings do not collide with one and other. It is important to understand that the system does not provide assurance that all appointments made by residents will be when the users want them to happen, here is where the staff members are part of the decision making.
 Requests will be pending to staff approval.
 
 A similar product that provides services is googles different provided services that fill the same goals.
@@ -58,7 +58,7 @@ Documentation will be provided according to course specifications, and on lower 
   
 ### Scope
 _**System includes:**_
-* The TBD web app
+* The Hostel Harmony web app
 * Implementation team
 * Users- staff and residents 
 * Client- staff member
@@ -90,7 +90,7 @@ UI will be decided according to next the sections in the SRS, and customer revie
 |2|  Staff member  |Authorized to Accept or Deny residents requests   |
 |3| Data base |Keep record of requests entered              |
 |4| Google calendar   |An API for managing schedules of residents       |
-||Stakeholders |Team of programmers working on SE course|
+||Stakeholders |Team of programmers working on Hostel Harmony web app for SE course|
 ### Main Use-case Diagram
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/MainUC.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/MainUC.PNG" width="672" height="472" />
 

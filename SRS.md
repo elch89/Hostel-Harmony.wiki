@@ -97,20 +97,23 @@ UI will be decided according to next the sections in the SRS, and customer revie
 ### UC1
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC1.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC1.PNG" width="672" height="472" />
 
+
+### will be updated soon again, according to client meeting--
+
 |  Subject |   Description        |
 |---------|-------------------|
-| Scenario Name | Manage Requests |
-|  Main Actor  | Staff Member |
-| Goal	| Accept or Deny residents requests|
+| Scenario Name | Viewing schedules |
+|  Main Actor  | Staff member|
+| Goal	|View Schedules of all the relevant residents|
 | Scope	| Staff Members, Calendar, Database|
-| Description| A Staff member will be able to Accept or Deny residents requests |
-| Trigger| Staff member entered to  "Manage Requests" section |
+| Description| A Staff member will be able to view the schedule of all the resdient that under his care |
+| Trigger| Staff member entered to  "View residents' diary" section |
 |Prerequisites | Staff member entered the web app |
-| Successful Completion Conditions| Resident got a response for his request |
-|Failure End Conditions| Resident did not got a response although staff members accepted/rejected his request |
-| Scenario Major Success| 1) Staff member presses "View all requests" <br> 2) selects one of the requests <br> 3) approves or rejects the requests <br> 4) The resident gets a response for his request |
-|Extensions (errors) | Connection issues while viewing requests OR auto-schedule of a meeting failed |
-| Alternative Scenario |1) Staff member looks at the backup file for unanswered requests <br> 2) Schedule a meeting manually|
+| Successful Completion Conditions| schedule of relevant resident appeared on screen |
+|Failure End Conditions| schedule of relevant resident didn't appeared on screen |
+| Scenario Major Success| 1) Staff member presses "View residents' diary" <br> 2) selects specific resident <br> 3) The resident's schedule appears on screen |
+|Extensions (errors) | Connectivity issues while trying to select a resident OR loading the relveant schedule failed |
+| Alternative Scenario |1) Staff member looks at the backup file <br> 2) looks at the previously printed schedule|
 
 ### UC2
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC2.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC2.PNG" width="672" height="472" />
@@ -119,25 +122,25 @@ UI will be decided according to next the sections in the SRS, and customer revie
 |  Subject |   Description        |
 |---------|-------------------|
 | Scenario Name | Submit a Request|
-|  Main Actor  | Resident  |
+|  Main Actor  | Resident's caretaker  |
 | Goal	| Submit a meeting request|
-| Scope	| Resident, Database|
-| Description| A Resident will be able to submit a meeting request|
-| Trigger	| Resident entered to "Submit a Request" section |
+| Scope	| Resident's caretaker, Database|
+| Description| A Resident's caretaker will be able to submit a meeting request|
+| Trigger	| Resident's caretaker entered to "Submit a Request" section |
 |Prerequisites | None  |
-| Successful Completion Conditions| Resident got a confirmation message |
-|Failure End Conditions | Resident did not got a confirmation message |
-| Scenario Major Success| 1) Resident pressed "Submit a Request" at the web-app <br> 2) enters his personal information <br> 3) submits his requests <br> 4) gets an confirmation message |
+| Successful Completion Conditions| Resident's caretaker got a confirmation message |
+|Failure End Conditions | Resident's caretaker did not got a confirmation message |
+| Scenario Major Success| 1) Resident's caretaker pressed "Submit a Request" at the web-app <br> 2) enters the residents personal information <br> 3) submits his requests <br> 4) gets an confirmation message |
 |Extensions (errors) | Connection issues while trying to submit a request OR Integrity check fails |
-| Alternative Scenario | Speak with staff member |
+| Alternative Scenario | Speak with Manager |
 
 ## User Stories
 ||  User Story  |      Short Description        |
 |-|---------|-------------------|
-|1|  Viewing Requests  |  As a Staff Member, I would like to view all request in one place so I could manage them more efficiently            |
-|2| Managing Requests  | As a Staff Member, I would like to have a message about concurrent events, so I won't approve a meeting that overlaps a different one
-|3|  Add/Remove Residents |  As a Staff Member, I would like to be able to add/remove residents from the database, so I will be able to keep the database up to date            |
-|4|  Submit a Request  |  As a Resident, I would like to submit a request at the easiest way possible, so I could have more time for my therapies       |
+|1|  Viewing Meetings |  As a Staff Member, I would like to view all the meetings of the my residents in one place so I could manage their's schedule more efficiently    |
+|2| Submitting Requests  | As a Staff Member, I would like to have a message about concurrent events, so I won't appoint a meeting that overlaps a different one
+|3|  Add/Remove Residents |  As a Manager, I would like to be able to add/remove residents from the database, so I will be able to keep the database up to date            |
+|4|  Submit a Request  |  As a Resident's caretaker, I would like to submit a request at the easiest way possible, so I could have more time for my resident |
 
 ## System Requirement Specification
 

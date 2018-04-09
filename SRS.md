@@ -185,4 +185,20 @@ disclosure are described below. Keep specific log or history data sets
 
 
 ## User Interface Prototype
+### Login screen
 
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/MainScreen.PNG?raw=true" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/MainScreen.PNG?raw=true" width="356" height="449" />
+
+
+### Menu 
+
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/afterLogin.PNG?raw=true" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/afterLogin.PNG?raw=true" width="356" height="449" />
+
+
+### Add Event 
+
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/addEvent.PNG?raw=true" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/addEvent.PNG?raw=true" width="356" height="449" />
+
+### View Diary 
+
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/viewDiary.PNG?raw=true" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/viewDiary.PNG?raw=true" width="356" height="449" />

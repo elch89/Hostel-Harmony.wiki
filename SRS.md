@@ -25,7 +25,7 @@
 
 3.  [User Stories](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#user-stories)
 
-4. [System Requirement Specification]((https://github.com/elchi28/Hostel-Harmony/wiki/SRS#system-requirement-specification))
+4. [System Requirement Specification]((https://github.com/elchi28/Hostel-Harmony/wiki/SRS#system-requirement-specification)
 
  4.1 [Functional Requirement](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#functional-requirement)
  
@@ -33,7 +33,7 @@
  
 5 [Security Requirements](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#security-requirements)
  
-6. [User Interface Prototype](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#user-interface=prototype)
+6. [User Interface Prototype](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#user-interface-prototype)
 
 
 ### Prototype & Risk Status

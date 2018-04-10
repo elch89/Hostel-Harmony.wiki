@@ -130,7 +130,7 @@ UI will be decided according to next the sections in the SRS, and customer revie
 |Prerequisites | None  |
 | Successful Completion Conditions| Resident's caretaker got a confirmation message |
 |Failure End Conditions | Resident's caretaker did not got a confirmation message |
-| Scenario Major Success| 1) Resident's caretaker pressed "Submit a Request" at the web-app <br> 2) enters the residents personal information <br> 3) submits his requests <br> 4) gets an confirmation message |
+| Scenario Major Success| 1) Resident's caretaker pressed "Submit a Request" at the web-app <br> 2) enters the residents personal information <br> 3) submits his requests <br> 4) passes feasibility check <br> 5) the system will add the event to the diary <br> 6) gets an confirmation message |
 |Extensions (errors) | Connection issues while trying to submit a request OR Integrity check fails |
 | Alternative Scenario | Speak with Manager |
 

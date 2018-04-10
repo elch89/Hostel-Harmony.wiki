@@ -3,35 +3,37 @@
 |----------|-----------|
 |Team: | [elchi28](https://github.com/elchi28),  [AlonSchwartz](https://github.com/AlonSchwartz),  [amitJas](https://github.com/amitJas),  [wisamsalame1](https://github.com/wisamsalame1)|
 # Table of Contents
-1.  [Introduction](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#introduction)------------------------------------------------------------------------------	5
+1.  [Introduction](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#introduction)
 
- 1.1  Purpose----------------------------------------------------------------------------------	5
+ 1.1  [Purpose](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#goal)
 
- 1.2  Scope------------------------------------------------------------------------------------	5
+ 1.2  [Scope](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#scope)
 
- 1.3  Glossary---------------------------------------------------------------------------------	5
+ 1.3  [Glossary](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#glossary)
 
- 1.4  Overview---------------------------------------------------------------------------------   5
+ 1.4  [Overview](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#overview)
 
-2. Use cases-----------------------------------------------------------------------------------  6
+2. [Use cases](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#use-cases)
 
- 2.1 Actor & Stakeholder Table------------------------------------------------------------------   6
+ 2.1 [Actor & Stakeholder Table](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#actor--stakeholder-table)
 
- 2.2 Main Use-case Diagram----------------------------------------------------------------------   7
+ 2.2 [Main Use-case Diagram](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#main-use-case-diagram)
 
- 2.3 UC1----------------------------------------------------------------------------------------   8
+ 2.3 [UC1](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#uc1)
 
- 2.4 UC2-----------------------------------------------------------------------------------------   8
+ 2.4 [UC2](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#uc2)
 
-3.  User Stories--------------------------------------------------------------------------------   9
+3.  [User Stories](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#user-stories)
 
-4. Functional Requirement---------------------------------------------------------- 10
+4. [System Requirement Specification]((https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#system-requirement-specification))
+
+ 4.1 [Functional Requirement](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#functional-requirement)
  
- 4.1 Non-functioanl Requirements--------------------------------------------------------------- 10
+ 4.2 [Non-functioanl Requirements](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#non-functional-requirements)
  
- 4.2 Security Requirements------------------------------------------------------------------------10
+5 [Security Requirements](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#security-requirements)
  
-5. User Interface Prototype------------------------------------------------------------------------11
+6. [User Interface Prototype](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#user-interface=prototype)
 
 
 ### Prototype & Risk Status
@@ -141,7 +143,7 @@ UI will be decided according to next the sections in the SRS, and customer revie
 
 ## System Requirement Specification
 
-## Functional Requirement:
+### Functional Requirement:
 
 - Administrator module
 - User Module
@@ -150,19 +152,19 @@ UI will be decided according to next the sections in the SRS, and customer revie
 
 The functionality of each module is as follows:
 
- ## Administrator module:
+ ### Administrator module:
 1. He can view the resident administration division of the different hostel and also view the notice boards
 3. Edit the details of the resident & modify the resident records
 
 
-## User Module
+### User Module
 1. It allows the different users to access the registration forms.
 
-## Hostel Module
+### Hostel Module
 At the end of the treatment they will be evacuated to the next resident.
 is required for the administrator to remove their records from the database tables.
 
-## Registration Module
+### Registration Module
 This section provides a form to the resident which can be filled by him ,and a copy of the filled page can be taken in the printed form. 
 
 

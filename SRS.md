@@ -108,12 +108,12 @@ UI will be decided according to next the sections in the SRS, and customer revie
 |Prerequisites | Staff member entered the web app |
 | Successful Completion Conditions| schedule of relevant resident appeared on screen |
 |Failure End Conditions| schedule of relevant resident didn't appeared on screen |
-| Scenario Major Success| 1) Staff member presses "View residents' diary" <br> 2) selects specific resident <br> 3) The resident's schedule appears on screen |
+| Scenario Major Success| 1) Staff member presses "View residents' diary" <br> 2) selects specific resident <br> 3) the resident's schedule appears on screen |
 |Extensions (errors) | Connectivity issues while trying to select a resident OR loading the relveant schedule failed |
 | Alternative Scenario |1) Staff member looks at the backup file <br> 2) looks at the previously printed schedule|
 
 ### UC2
-<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC2.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC2.PNG" width="672" height="472" />
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC2.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC2.PNG" width="672" height="524" />
 
 
 |  Subject |   Description        |

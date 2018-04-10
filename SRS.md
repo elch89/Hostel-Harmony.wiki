@@ -3,7 +3,7 @@
 |----------|-----------|
 |Team: | [elchi28](https://github.com/elchi28),  [AlonSchwartz](https://github.com/AlonSchwartz),  [amitJas](https://github.com/amitJas),  [wisamsalame1](https://github.com/wisamsalame1)|
 # Table of Contents
-1.  Introduction------------------------------------------------------------------------------	5
+1.  [Introduction](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#introduction)------------------------------------------------------------------------------	5
 
  1.1  Purpose----------------------------------------------------------------------------------	5
 

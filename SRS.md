@@ -92,13 +92,10 @@ UI will be decided according to next the sections in the SRS, and customer revie
 |4| Google calendar   |An API for managing schedules of residents       |
 ||Stakeholders |Team of programmers working on Hostel Harmony web app for SE course|
 ### Main Use-case Diagram
-<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/MainUC.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/MainUC.PNG" width="672" height="472" />
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/MainUC.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/MainUC.PNG" width="672" height="524" />
 
 ### UC1
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC1.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC1.PNG" width="672" height="472" />
-
-
-### will be updated soon again, according to client meeting--
 
 |  Subject |   Description        |
 |---------|-------------------|

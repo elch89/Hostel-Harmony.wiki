@@ -45,35 +45,35 @@ Risk status unchanged
 
 ## Introduction
 ### Goal
-Hostel Harmony is a web application with the main goal of synchronizing meeting and schedules for Hostel Kotteb residents. 
-The app will have a clear separation between staff members and residents (about 30 people).
-Will use a google calendar API, for assigning schedule. And a **-similar-** interface to google FORMS will be implemented by team members, where residents will fill in details of meetings and appointments. note: Will be adjusted to residents abilities or needs, and characteristics will be decided in further project reviews.
-Another functionality to be added is alerting residents of coming up appointment, platform used will be decided in future project reviews / SRS review.  
+
+Hostel Harmony is a web application with the main goal of synchronizing meeting and schedules for Hostel Kotteb residents(about 30 people) and staff members. 
+
+The app will use a google calendar API, for assigning schedule. And a form service will be implemented by team members, where staff will fill in details of meetings and appointments. Note: system should be ready to be adjusted in future to residents use as well.  
 The environment of work is smartphones and PC's, or what ever platform that fits the environment of web applications.
 
-Hostel Harmony is presented to solve synchronization of residents requests for meetings or medical appointments, providing assurance that meetings do not collide with one and other. It is important to understand that the system does not provide assurance that all appointments made by residents will be when the users want them to happen, here is where the staff members are part of the decision making.
-Requests will be pending to staff approval.
+Hostel Harmony is presented to solve synchronization problems of residents meetings or medical appointments with the schedules of the hostel and the staff members, making sure that meetings do not collide with one and other. It is important to understand that the system does not provide assurance that all appointments made by users will be when they want them to happen.
+Requests will be pending to availability of staff members  and general schedule of the institute.
 
-A similar product that provides services is googles different provided services that fill the same goals.
-This product will be more accessible to the hostels resident, and will provide a more unified way of schedule synchronizing and use an efficient way of alerting residents about schedule.
-Documentation will be provided according to course specifications, and on lower level will be provided to the client. 
+A similar product that provides services is- googles different provided services that fill the same goals.
+This product will be more accessible to the hostels staff members, and will provide a more unified way of schedule synchronizing.
+Documentation will be provided according to SE course specifications, and on lower level will be provided to the client. 
   
 ### Scope
 _**System includes:**_
 * The Hostel Harmony web app
-* Implementation team
-* Users- staff and residents 
-* Client- staff member
+* Development team
+* Users- staff (and residents) 
+* Client- a staff member
 
 _**Features:**_
 
-Using existing interface such as calendar API and a similar interface to google forms implemented by team, provides proper synchronizing and hopefully a fail proof system due to build similar to existing reliable apps.
+Using existing interface such as calendar API and a form service implemented by development team, provides proper synchronizing and hopefully a fail proof system due to build similar to existing reliable apps.
 
-Different levels of program interface according to users role in the organization.  
+Different levels of program interface according to users role in the organization(administrator, staff etc.).  
 
 ### Glossary
 
-**_User-_** Staff members and Hostel Kottev residents
+**_User-_** Staff members
 
 **_Client-_** Hostel Kottev's specific representative
 
@@ -82,17 +82,19 @@ Different levels of program interface according to users role in the organizatio
 ### Overview
 Use cases will be provided, and system functional / none functional specifications and requirements.
 Will allow a better understanding of the system.
-UI will be decided according to next the sections in the SRS, and customer review.
+UI prototype is preliminary and shows one of the use-cases.  
 
 ## Use cases
 ### Actor & Stakeholder Table
 ||  Actor  |      Goals        |
 |-|---------|-------------------|
-|1|  Resident  |Submits meetings/ appointments requests  |
-|2|  Staff member  |Authorized to Accept or Deny residents requests   |
-|3| Data base |Keep record of requests entered              |
-|4| Google calendar   |An API for managing schedules of residents       |
+|1.|  Administrator  |A staff member authorized to Accept or Deny requests and set schedules of all hostel residents  |
+|2.| Staff members  | Submit a request and view a resident's schedule or general hostel schedule |
+|3.| Resident's caretaker | Submits a request to a specific resident |
+|4.| Data base |Keep record of requests entered              |
+|5.| Google calendar   |An API for managing schedules of residents       |
 ||Stakeholders |Team of programmers working on Hostel Harmony web app for SE course|
+|||Residents getting a schedule  |
 ### Main Use-case Diagram
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/MainUC.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/MainUC.PNG" width="672" height="524" />
 

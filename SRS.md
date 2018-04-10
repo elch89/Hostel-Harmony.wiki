@@ -5,35 +5,35 @@
 # Table of Contents
 1.  [Introduction](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#introduction)
 
- 1.1  [Purpose](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#goal)
+ 1.1  [Purpose](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#goal)
 
- 1.2  [Scope](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#scope)
+ 1.2  [Scope](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#scope)
 
- 1.3  [Glossary](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#glossary)
+ 1.3  [Glossary](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#glossary)
 
- 1.4  [Overview](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#overview)
+ 1.4  [Overview](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#overview)
 
-2. [Use cases](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#use-cases)
+2. [Use cases](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#use-cases)
 
- 2.1 [Actor & Stakeholder Table](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#actor--stakeholder-table)
+ 2.1 [Actor & Stakeholder Table](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#actor--stakeholder-table)
 
- 2.2 [Main Use-case Diagram](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#main-use-case-diagram)
+ 2.2 [Main Use-case Diagram](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#main-use-case-diagram)
 
- 2.3 [UC1](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#uc1)
+ 2.3 [UC1](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#uc1)
 
- 2.4 [UC2](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#uc2)
+ 2.4 [UC2](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#uc2)
 
-3.  [User Stories](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#user-stories)
+3.  [User Stories](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#user-stories)
 
-4. [System Requirement Specification]((https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#system-requirement-specification))
+4. [System Requirement Specification]((https://github.com/elchi28/Hostel-Harmony/wiki/SRS#system-requirement-specification))
 
- 4.1 [Functional Requirement](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#functional-requirement)
+ 4.1 [Functional Requirement](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#functional-requirement)
  
- 4.2 [Non-functioanl Requirements](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#non-functional-requirements)
+ 4.2 [Non-functioanl Requirements](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#non-functional-requirements)
  
-5 [Security Requirements](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#security-requirements)
+5 [Security Requirements](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#security-requirements)
  
-6. [User Interface Prototype](https://github.com/elchi28/Hostel-Harmony/wiki/SRS/_edit#user-interface=prototype)
+6. [User Interface Prototype](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#user-interface=prototype)
 
 
 ### Prototype & Risk Status

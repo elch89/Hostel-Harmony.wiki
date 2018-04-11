@@ -31,15 +31,12 @@
  
  4.2 [Non-functioanl Requirements](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#non-functional-requirements)
  
-5 [Security Requirements](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#security-requirements)
+5. [Security Requirements](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#security-requirements)
+
+6. [Prototype & Risk Status](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#prototype--risk-status)
  
-6. [User Interface Prototype](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#user-interface-prototype)
+7. [User Interface Prototype](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#user-interface-prototype)
 
-
-### Prototype & Risk Status
-Prototype not built yet, due to delay in meeting client. 
-
-Risk status unchanged
 
 ### [SRS-Review-Summary](https://github.com/elchi28/Hostel-Harmony/wiki/SRS-Review-Summary)
 
@@ -49,7 +46,7 @@ Risk status unchanged
 Hostel Harmony is a web application with the main goal of synchronizing meeting and schedules for Hostel Kotteb residents(about 30 people) and staff members. 
 
 The app will use a google calendar API, for assigning schedule. And a form service will be implemented by team members, where staff will fill in details of meetings and appointments. Note: system should be ready to be adjusted in future to residents use as well.  
-The environment of work is smartphones and PC's, or what ever platform that fits the environment of web applications.
+The environment of work is smartphones and PC's, or any platform that fits the environment of web applications.
 
 Hostel Harmony is presented to solve synchronization problems of residents meetings or medical appointments with the schedules of the hostel and the staff members, making sure that meetings do not collide with one and other. It is important to understand that the system does not provide assurance that all appointments made by users will be when they want them to happen.
 Requests will be pending to availability of staff members  and general schedule of the institute.
@@ -156,7 +153,7 @@ The functionality of each module is as follows:
 
  ### Administrator module:
 1. He can view the resident administration division of the different hostel and also view the notice boards
-3. Edit the details of the resident & modify the resident records
+2. Edit the details of the resident & modify the resident records
 
 
 ### User Module
@@ -177,6 +174,7 @@ This section provides a form to the resident which can be filled by him ,and a c
 2) The software shall support use of multiple users at a time.
 3) There are no other specific performance requirements that will
 affect development
+4) The system shall be ready to be adjusted in future to resident's use as well.
 
 ## Security Requirements
 
@@ -187,6 +185,14 @@ disclosure are described below. Keep specific log or history data sets
 2) Restrict communications between some areas of the program
 3) Check data integrity for critical variables
 
+## Prototype & Risk Status
+Prototype preliminary , due to delay in meeting client.
+ Important: The prototype UI is very similar to mobile app, and will be adjusted to web app interface.
+ It is built that way for the desirable mobile interface of the software.
+
+###Risk status:
+| Risk | Status |
+|------|--------|
 
 ## User Interface Prototype
 ### Login screen

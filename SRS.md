@@ -38,18 +38,29 @@
 7. [User Interface Prototype](https://github.com/elchi28/Hostel-Harmony/wiki/SRS#user-interface-prototype)
 
 
+
+
 ### [SRS-Review-Summary](https://github.com/elchi28/Hostel-Harmony/wiki/SRS-Review-Summary)
 
 ## Introduction
 ### Goal
 
 Hostel Harmony is a web application with the main goal of synchronizing meeting and schedules for Hostel Kotteb residents(about 30 people) and staff members. 
+Schedules to sync are divided to three different types: 
+* Staff
+* Hostel
+* Residents (mostly individual)
 
-The app will use a google calendar API, for assigning schedule. And a form service will be implemented by team members, where staff will fill in details of meetings and appointments. Note: system should be ready to be adjusted in future to residents use as well.  
-The environment of work is smartphones and PC's, or any platform that fits the environment of web applications.
+The app will use a google calendar API, for assigning a schedule. And a form service will be implemented by team members, where staff will fill in details of meetings and appointments. 
+Notes: 
+* System should be ready to be adjusted in future to residents use as well.
+* At the first stages of the project, data base changes will be open to the administrator only.    
+The environment of work is any platform that fits the environment of web applications.
 
-Hostel Harmony is presented to solve synchronization problems of residents meetings or medical appointments with the schedules of the hostel and the staff members, making sure that meetings do not collide with one and other. It is important to understand that the system does not provide assurance that all appointments made by users will be when they want them to happen.
-Requests will be pending to availability of staff members  and general schedule of the institute.
+The app will have two different interface modes- administrator and staff member or Resident's caretaker.
+
+Hostel Harmony is presented to solve synchronization problems of residents meetings or medical appointments with the schedules of the hostel and the staff members, making sure that meetings do not collide with one and other or with hostel general weekly schedule. It is important to understand that the system does not provide assurance that all appointments made by users will be when they want them to happen.
+Requests will be pending on availability of staff members  and general schedule of the institute.
 
 A similar product that provides services is- googles different provided services that fill the same goals.
 This product will be more accessible to the hostels staff members, and will provide a more unified way of schedule synchronizing.
@@ -70,11 +81,16 @@ Different levels of program interface according to users role in the organizatio
 
 ### Glossary
 
-**_User-_** Staff members
+**_User-_** Any staff members of Hostel Kottev
 
-**_Client-_** Hostel Kottev's specific representative
+**_Resident's caretaker-_** A personal caretaker of a specific resident, responsible for a resident being and private schedule. A user
 
-...
+**_Administrator-_** A individual with the exclusive permissions in the built system
+
+**_Client-_** Hostel Kottev's specific representative, and administrator of the hostel
+
+**_Resident-_** A resident of the hostel with a certain mental, sometimes health, condition. taken care of by staff
+
 
 ### Overview
 Use cases will be provided, and system functional / none functional specifications and requirements.
@@ -198,8 +214,8 @@ Prototype preliminary , due to delay in meeting client.
 |Team members reassigned, resulting less programming resources and setback in project planning| solved |
 |Customer expectations not reached| Expectations clarified|
 |Problems with setting up team meeting or client meetings | Unchanged |
-|Team member is not available for a long time | Unsolved|
-Risk table:[link]()
+|Team member is not available for a long time | Unchanged |
+Risk table:[link](https://github.com/elchi28/Hostel-Harmony/wiki/Inception---Planning#risk-management-preliminary)
 
 ## User Interface Prototype
 ### Login screen

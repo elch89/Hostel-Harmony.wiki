@@ -162,35 +162,36 @@ UI prototype is preliminary and shows one of the use-cases.
 
 - Administrator module
 - User Module
-- Hostel Module
-- Registration Module
+- Meeting submission Module
 
 The functionality of each module is as follows:
 
  ### Administrator module:
-1. He can view the resident administration division of the different hostel and also view the notice boards
-2. Edit the details of the resident & modify the resident records
+1. He can view the resident administration division of the hostel and also view and edit the notice boards
+2. Edit the details of the resident and staff, and modify the resident records
+3. Add/ remove residents and staff
 
 
 ### User Module
-1. It allows the different users to access the registration forms.
-
-### Hostel Module
-At the end of the treatment they will be evacuated to the next resident.
-is required for the administrator to remove their records from the database tables.
-
-### Registration Module
-This section provides a form to the resident which can be filled by him ,and a copy of the filled page can be taken in the printed form. 
+1. It allows the different users to access the meeting submission form.
+2. View private and general schedule 
 
 
-## Non-functioanl Requirements
+### Meeting submission Module
+This section provides a form to the staff member which can be filled by him ,and a copy of the filled page can be taken in the printed form. 
 
 
-1) The database shall be able to accommodate a 10 record to store.
-2) The software shall support use of multiple users at a time.
+## Non-functional Requirements
+
+
+1) The software shall support use of multiple users at a time.
+2) In addition there will be no collision of events for the same resident or staff
 3) There are no other specific performance requirements that will
 affect development
-4) The system shall be ready to be adjusted in future to resident's use as well.
+4) The system shall be ready to be adjusted in future to resident's use as well
+5) At the first stages of the project, data base including- personal details, hostel and staffs schedule changes will be open to the administrator only
+6) When a meeting requires that resident needs to be accompanied by caretaker is submitted into a form, software should check if there is an available caretaker and alert if there is no caretaker available
+7) Schedules should be presented in a weekly display  
 
 ## Security Requirements
 

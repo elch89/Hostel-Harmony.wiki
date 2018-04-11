@@ -193,7 +193,13 @@ Prototype preliminary , due to delay in meeting client.
 ### Risk status:
 | Risk | Status |
 |------|--------|
-|||
+|Understand Google Calendar API| Unchanged |
+|Online usable SMS services that are free| Canceled | 
+|Team members reassigned, resulting less programming resources and setback in project planning| solved |
+|Customer expectations not reached| Expectations clarified|
+|Problems with setting up team meeting or client meetings | Unchanged |
+|Team member is not available for a long time | Unsolved|
+Risk table:[link]()
 
 ## User Interface Prototype
 ### Login screen

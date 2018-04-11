@@ -190,7 +190,7 @@ Prototype preliminary , due to delay in meeting client.
  Important: The prototype UI is very similar to mobile app, and will be adjusted to web app interface.
  It is built that way for the desirable mobile interface of the software.
 
-###Risk status:
+### Risk status:
 | Risk | Status |
 |------|--------|
 |||

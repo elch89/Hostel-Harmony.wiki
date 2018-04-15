@@ -10,5 +10,5 @@
 | 9/4/18 | 2 | Prototype adjustments according to client review |
 | 11/4/18 | 1 | SRS adjustment according to client review |
 | 11/4/18 | 0.2 | SRS review |
-| 15/4/18 | .. | SDS planning |
+| 15/4/18 | 3.5 | SDS planning |
 |  |  |  | 

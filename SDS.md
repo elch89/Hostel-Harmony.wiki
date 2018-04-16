@@ -12,8 +12,16 @@ In this document we will describe in detail the software architecture and design
 * To start planning our system according to the SRS, and try to see if our SRS is right
 * To make sure our design is modular 
 
-### Capabilities
+### Product Capabilities
 
+* **Validation that the user is human** - we will use google's authentication OR reCAPTCHA.
+* **Speedy Response** - We will use Angular with components, so switching pages will take less then 2 seconds.
+* **User Friendly** - Our app would be easy to use with simple interface, so in the future the residents will be able to use it also.
+* **Collision Detection** - Will be able to detect collision events (Feasibility check).
+* **Caretaker Availability** - Will be able to detect events that required a caretaker, but there is no caretaker available (Feasibility check).
+* **Adding Users** - The admin will be able to add new Staff members or new residents
+* **Adding Events** - Will be able to add event requests. In case of a successful feasibility check, it will be added as a meeting to schedule.
+* **Schedule review** - Will be able to show user's schedule 
 
 ## UML Modeling
 

@@ -40,7 +40,14 @@ In case the check was unsuccessful - the user will be moved back to "add event".
 
 ## Persistence
 
+We will use firebase servers for storing:
+* personal information of the staff and residents
+* Meetings
+
+When a user submitting an event, the database is synchronized with the server and keeps the data up-to-date. 
+
 ## Non-functional Requirements
+
 
 ## Risk management
 

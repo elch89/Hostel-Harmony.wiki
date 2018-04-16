@@ -109,7 +109,7 @@ UI prototype is preliminary and shows one of the use-cases.
 ||Stakeholders |Team of programmers working on Hostel Harmony web app for SE course|
 |||Residents getting a schedule  |
 ### Main Use-case Diagram
-<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/MainUC.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/MainUC.PNG" width="672" height="524" />
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/MainUC-V2.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/MainUC.PNG" width="672" height="524" />
 
 ### UC1
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC1.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/UC1.PNG" width="672" height="472" />

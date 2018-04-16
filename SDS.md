@@ -30,7 +30,7 @@ The CRC cards represents the responsibility and collaborations of each one.
 
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/statechart.PNG?raw=true" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/statechart.PNG?raw=true" width="672" height="524" />
 
-# This chart represents the scenario of adding an event to the system. 
+This chart represents the scenario of adding an event to the system. 
 After login, the user chooses at the menu to add event, and enters all the relevant data about this event.
 After that, there is a feasibility check - to confirm that this event doesn't overlaps any other event.
 If a caretaker needs to take part at the event, the feasibility check that there is a caretaker available.

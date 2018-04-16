@@ -63,10 +63,10 @@ We will base on firebase security. Their servers are secured and have they have 
 
 |    Risk   |Severity (1-3)| Probability (1-3)  | Prevention Plan|   Contingency Plan   | Risk Status |
 |-----------|--------------|--------------------|----------------|----------------------|-------------|
-|Understand Google Calendar API|||| further research online|
+|Understand Google Calendar API|3|1|further research online|Use a different calendar |Unchanged|
 |Online usable SMS services that are free|NA|NA|NA| Is optional, further research needed- low risk| Canceled
 |Team members reassigned, resulting less programming resources and setback in project planning|3|3|| try to recover quickly|solved|
-|Customer expectations not reached, or over expectations|||| Make expectations clear with client|
-|Problems with setting up team meeting or client meetings |||| set up a weekly schedule|
-|Team member is not available for a long time |||| Try and keep some sort of communication with member|
+|Customer expectations not reached, or over expectations|2-3|1|Make expectations clear with client and show him a our progress on regular basis| Ask for clarification and make changes accordingly   | Unchanged|
+|Problems with setting up team meeting or client meetings |3|2|set up a weekly schedule and keep updating on regular basis | discuss via mails, Skype, phone, conference calls | Unchanged|
+|Team member is not available for a long time |3|1|Try and keep some sort of communication with member | Make adjustments as we were one member less| Unchanged |
 

@@ -8,7 +8,7 @@
 ### Capabilities
 
 
-## Design Diagrams
+## UML Modeling
 
 ### Deployment Diagrams
 

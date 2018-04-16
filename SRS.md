@@ -221,8 +221,7 @@ Risk table:[link](https://github.com/elchi28/Hostel-Harmony/wiki/Inception---Pla
 
 ## User Interface Prototype
 ### Link to prototype build on Angular - preliminary -
-
-open to changes: https://proto-429ce.firebaseapp.com
+ https://proto-429ce.firebaseapp.com
 
 ### Login screen
 

@@ -220,6 +220,10 @@ Prototype preliminary , due to delay in meeting client.
 Risk table:[link](https://github.com/elchi28/Hostel-Harmony/wiki/Inception---Planning#risk-management-preliminary)
 
 ## User Interface Prototype
+### Link to prototype build on Angular - preliminary -
+
+open to changes: https://proto-429ce.firebaseapp.com
+
 ### Login screen
 
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/MainScreen.PNG?raw=true" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/MainScreen.PNG?raw=true" width="356" height="449" />

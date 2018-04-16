@@ -3,7 +3,14 @@
 
 ## Introduction
 
+In this document we will describe in detail the software architecture and design of our project. We will provide several views of the system design to facilitate communication and understanding of the system. 
+
 ### Document goals
+
+* To show the main classes in our project
+* To make system structure clear, so we can proceed on implementing swiftly
+* To start planning our system according to the SRS, and try to see if our SRS is right
+* To make sure our design is modular 
 
 ### Capabilities
 

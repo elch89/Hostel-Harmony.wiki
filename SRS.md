@@ -153,7 +153,7 @@ UI prototype is preliminary and shows one of the use-cases.
 |-|---------|-------------------|
 |1|  Viewing Meetings |  As a Staff Member, I would like to view all the meetings of the my residents in one place so I could manage their's schedule more efficiently    |
 |2| Submitting Requests  | As a Staff Member, I would like to have a message about concurrent events, so I won't appoint a meeting that overlaps a different one
-|3|  Add/Remove Residents |  As a Manager, I would like to be able to add/remove residents from the database, so I will be able to keep the database up to date            |
+|3|  Add Residents |  As a Manager, I would like to be able to add residents from the database, so I will be able to keep the database up to date            |
 |4|  Submit a Request  |  As a Resident's caretaker, I would like to submit a request at the easiest way possible, so I could have more time for my resident |
 
 ## System Requirement Specification
@@ -169,7 +169,7 @@ The functionality of each module is as follows:
  ### Administrator module:
 1. He can view the resident administration division of the hostel and also view and edit the notice boards
 2. Edit the details of the resident and staff, and modify the resident records
-3. Add/ remove residents and staff
+3. Add residents and staff
 
 
 ### User Module

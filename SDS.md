@@ -48,6 +48,13 @@ When a user submitting an event, the database is synchronized with the server an
 
 ## Non-functional Requirements
 
+Some of the factors that are identified to protect the software from accidental or malicious access, use, modification, destruction, or disclosure are described below. Keep specific log or history data sets
+
+### Assign certain functions to different modules 
+ 
+
+2) Restrict communications between some areas of the program
+3) Check data integrity for critical variables
 
 ## Risk management
 

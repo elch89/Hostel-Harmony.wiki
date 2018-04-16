@@ -11,4 +11,6 @@
 | 11/4/18 | 1 | SRS adjustment according to client review |
 | 11/4/18 | 0.2 | SRS review |
 | 15/4/18 | 3.5 | SDS planning |
+| 16/04/18 | 4 | SDS execution & prototype build | 
 |  |  |  | 
+

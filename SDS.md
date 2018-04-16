@@ -61,4 +61,12 @@ We will base on firebase security. Their servers are secured and have they have 
 
 ## Risk management
 
+|    Risk   |Severity| Probability  | Prevention Plan|   Contingency Plan   | Risk Status |
+|-----------|--------|--------------|----------------|----------------------|-------------|
+|Understand Google Calendar API|||| further research online|
+|Online usable SMS services that are free|NA|NA|NA| Is optional, further research needed- low risk| Canceled
+|Team members reassigned, resulting less programming resources and setback in project planning|||| high- try to recover quickly|solved|
+|Customer expectations not reached, or over expectations|||| Make expectations clear with client|
+|Problems with setting up team meeting or client meetings |||| set up a weekly schedule|
+|Team member is not available for a long time |||| Try and keep some sort of communication with member|
 

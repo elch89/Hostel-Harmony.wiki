@@ -50,11 +50,14 @@ When a user submitting an event, the database is synchronized with the server an
 
 Some of the factors that are identified to protect the software from accidental or malicious access, use, modification, destruction, or disclosure are described below. Keep specific log or history data sets
 
-### Assign certain functions to different modules 
- 
+### There will be no collision of events for the same resident or staff -
+As displayed at the statechart, we have a feasibility check that ensures there is no collision. 
 
-2) Restrict communications between some areas of the program
-3) Check data integrity for critical variables
+### When a meeting requires that resident needs to be accompanied by caretaker, software should check if there is an available caretaker -
+The feasibility check checks this part as well.
+
+### Security -
+We will base on firebase security. Their servers are secured and have they have secured authentication. 
 
 ## Risk management
 

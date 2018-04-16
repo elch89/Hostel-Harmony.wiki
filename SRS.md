@@ -154,7 +154,8 @@ UI prototype is preliminary and shows one of the use-cases.
 |1|  Viewing Meetings |  As a Staff Member, I would like to view all the meetings of the my residents in one place so I could manage their's schedule more efficiently    |
 |2| Submitting Requests  | As a Staff Member, I would like to have a message about concurrent events, so I won't appoint a meeting that overlaps a different one
 |3|  Add Residents |  As a Manager, I would like to be able to add residents from the database, so I will be able to keep the database up to date            |
-|4|  Submit a Request  |  As a Resident's caretaker, I would like to submit a request at the easiest way possible, so I could have more time for my resident |
+|4|  Edit Residents/Staff Info |  As a Manager, I would like to be able to edit Residents/Staff info such as personal info and if he's an active member, so I will be able to keep the database up to date            |
+|5|  Submit a Request  |  As a Resident's caretaker, I would like to submit a request at the easiest way possible, so I could have more time for my resident |
 
 ## System Requirement Specification
 

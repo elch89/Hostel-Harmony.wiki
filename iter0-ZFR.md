@@ -35,13 +35,20 @@ Our team is dynamic and issues are assigned on "as needed"-basis at the current 
 Estimation according to [milestone](https://github.com/elchi28/Hostel-Harmony/milestone/1)
 
 ## Prototype
-
+Our [protoype](https://proto-429ce.firebaseapp.com)
 
 ## Documentation
+- [SRS](https://github.com/elchi28/Hostel-Harmony/wiki/SRS)
+- [SDS](https://github.com/elchi28/Hostel-Harmony/wiki/SDS)
 
 ### Meeting Summaries
 
-
 ### Retrospective
+## Process, Methods & Tools
+- Visual studio code
+- Angular2
+- Firebase data base
+- Third party calendar
 
-### Next Iteration Planning
+## Next Iteration Planning
+Our next Iteration [page](https://github.com/elchi28/Hostel-Harmony/wiki/Iter1-MVP)

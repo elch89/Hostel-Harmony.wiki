@@ -14,22 +14,25 @@
   - [Next Iteration Planning](https://github.com/elchi28/Hostel-Harmony/wiki/Iter0-ZFR#next-iteration-planning)
 
 ## Iteration Goals
-
-This iteration, as the name suggests, is a zero feature release, and its goals are:
+- Team regrouping
 - Plan the main tasks that would be distributed among the team members
-- Assign each team member his or her own area in the product
-- Categorize the tasks to different priorities and assign them to their iteration
-- Start writing the user manual
-- Add important developers information to the README
-- Update on the prototype status
+- Assign each team member to tasks
+- Open developer and user manual page with table of content 
+- Initializing version control
+- Exploring the necessary development tools for product
 
 ## Team Roles
+Our team is dynamic and issues are assigned on "as needed"-basis at the current iteration. The representative regrading inquires in front of our organization is Elchanan Barnett.
 
 ## Task Management
 
 ### Issues and boards
+- [link](https://github.com/elchi28/Hostel-Harmony/projects) to Kanban board
+
+- [link](https://github.com/elchi28/Hostel-Harmony/issues) to issues
 
 ### Total Estimation
+Estimation according to [milestone](https://github.com/elchi28/Hostel-Harmony/milestone/1)
 
 ## Prototype
 

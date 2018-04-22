@@ -11,6 +11,7 @@
 - [Documentation](https://github.com/elchi28/Hostel-Harmony/wiki/Iter0-ZFR#documentation)
   - [Meeting summaries](https://github.com/elchi28/Hostel-Harmony/wiki/Iter0-ZFR#meeting-summaries)
   - [Retrospective](https://github.com/elchi28/Hostel-Harmony/wiki/Iter0-ZFR#retrospective)
+  - [Process, Methods & Tools](https://github.com/elchi28/Hostel-Harmony/wiki/Iter0-ZFR#process-methods--tools)
   - [Next Iteration Planning](https://github.com/elchi28/Hostel-Harmony/wiki/Iter0-ZFR#next-iteration-planning)
 
 ## Iteration Goals

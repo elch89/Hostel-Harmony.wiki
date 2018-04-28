@@ -17,7 +17,7 @@
 ## How to get the code
 The code is available on our github project page. You can find it [here](https://github.com/elchi28/Hostel-Harmony).
 ## Project license
-Open source code with BSD License and with copyrights to JCE - Jerusalem Collage of Engineering. 
+Open source code with BSD License and with copyrights to JCE - Jerusalem College of Engineering. 
 
 ## Code Structure
 Our code contains:

@@ -30,6 +30,7 @@ Our project is a web-app, so you won't need to compile or to build it. All you n
 
 ## How to test/debug the code
 **Running the code on localhost:**
+
 Enter app directory: 
 
 $ cd app-name

@@ -9,10 +9,6 @@
 
 [How to test/debug the code](https://github.com/elchi28/Hostel-Harmony/wiki/Developer-Manual#How-to-test/debug-the-code)
 
-[How to Build/Compile](https://github.com/elchi28/Hostel-Harmony/wiki/Developer-Manual#How-to-Build/Compile)
-
-[How to test/debug the code](https://github.com/elchi28/Hostel-Harmony/wiki/Developer-Manual#How-to-test/debug-the-code)
-
 [Creating a new version](https://github.com/elchi28/Hostel-Harmony/wiki/Developer-Manual#creating-a-new-version)
 
 [Bug list](https://github.com/elchi28/Hostel-Harmony/wiki/Developer-Manual#Bug-list)

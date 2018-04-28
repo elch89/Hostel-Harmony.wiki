@@ -38,6 +38,8 @@ Estimation according to [milestone](https://github.com/elchi28/Hostel-Harmony/mi
 ## Prototype
 Our [protoype](https://proto-429ce.firebaseapp.com)
 
+Files are in main Readme page.
+
 ## Documentation
 - [SRS](https://github.com/elchi28/Hostel-Harmony/wiki/SRS)
 - [SDS](https://github.com/elchi28/Hostel-Harmony/wiki/SDS)

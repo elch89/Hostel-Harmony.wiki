@@ -46,6 +46,7 @@ Our [protoype](https://proto-429ce.firebaseapp.com)
 After meeting client and showing him what we are planning to do, and getting more ideas and extra features that are wanted, it has been agreed by him that we got the project planning right.  Now its time to bring the project into life and start the iterations. 
 
 And after consulting with the course instructors, certain changes were made in the tools that are going to be used during the project, such as implementing a calendar from NPM repository and adjusting it to our needs, and in addition use tools by firebase that were presented to us by instructors.
+We also relized the css design is in very low priority right now
 
 ### Retrospective
 The team showed a lot of cooperation during the current iteration, all understood the goals to be met, and are ready to move forward. 

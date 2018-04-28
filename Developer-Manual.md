@@ -1,4 +1,22 @@
 ## Table of Content
+[How to get the code](https://github.com/elchi28/Hostel-Harmony/wiki/Developer-Manual#how-to-get-the-code)
+
+[Project license](https://github.com/elchi28/Hostel-Harmony/wiki/Developer-Manual#Project-license)
+
+[Code Structure](https://github.com/elchi28/Hostel-Harmony/wiki/Developer-Manual#Code-Structure)
+
+[How to Build/Compile](https://github.com/elchi28/Hostel-Harmony/wiki/Developer-Manual#How-to-Build/Compile)
+
+[How to test/debug the code](https://github.com/elchi28/Hostel-Harmony/wiki/Developer-Manual#How-to-test/debug-the-code)
+
+[How to Build/Compile](https://github.com/elchi28/Hostel-Harmony/wiki/Developer-Manual#How-to-Build/Compile)
+
+[How to test/debug the code](https://github.com/elchi28/Hostel-Harmony/wiki/Developer-Manual#How-to-test/debug-the-code)
+
+[Creating a new version](https://github.com/elchi28/Hostel-Harmony/wiki/Developer-Manual#creating-a-new-version)
+
+[Bug list](https://github.com/elchi28/Hostel-Harmony/wiki/Developer-Manual#Bug-list)
+
 
 ## How to get the code
 The code is available on our github project page. You can find it [here](https://github.com/elchi28/Hostel-Harmony).

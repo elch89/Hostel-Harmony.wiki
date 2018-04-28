@@ -1,4 +1,4 @@
-## Table of Content
+## Table of Contents
 [How to get the code](https://github.com/elchi28/Hostel-Harmony/wiki/Developer-Manual#how-to-get-the-code)
 
 [Project license](https://github.com/elchi28/Hostel-Harmony/wiki/Developer-Manual#Project-license)
@@ -48,7 +48,7 @@ After that, you can see if all the components is responding as you wanted them t
 For further debugging, you can press F12. Clicking this button will open a small window on the right/bottom (browser related). There you have a console, inspector, device toolbar (to check how the site looks on different devices) and more debugging tools.
 
 ## Creating a new version
-Each version will be at the following format: x.y, where x = major version number (1, 2, 3, etc) and y = fix number.
+Each version will be at the following format: x.y, where x = major version number (1,2,3, etc) and y = fix number.
 
 For instance:
 

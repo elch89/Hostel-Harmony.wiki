@@ -1,9 +1,7 @@
 ## Development tools
 * [Angular2](https://angular.io/)
-* / Database - placeholder /
-* [Google Calendar API](https://developers.google.com/calendar/)
-* [Online SMS API](https://www.textlocal.com/integrations/api/) (just an example)
-* [Firebase](https://console.firebase.google.com/) or [Heroku](https://www.heroku.com/)
+* [Calendar npm template ](https://www.npmjs.com/package/angular-calendar)
+* [Firebase](https://console.firebase.google.com/)
 * [Visual Studio Code](https://code.visualstudio.com/)
 * [Git/GitHub](https://github.com/)
 

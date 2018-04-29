@@ -14,6 +14,7 @@
 | 16/04/18 | 4 | SDS execution & prototype build | 
 | 22/4/18 | 2 | ZFR iteration |
 | 23/4/18 | 2 | Prototype reevaluation & User story identification, client meeting planning  |
-| 26/4/18 |  | Client meeting for SRS review |
+| 26/4/18 | 1 | Client meeting for SRS review |
+| 29/4/18 | 2 | Begin Iterations & finish documentation |
 |  |  |  | 
 

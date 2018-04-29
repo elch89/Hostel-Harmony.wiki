@@ -40,6 +40,9 @@ The app has an access to the database, and there it has two options:
 
 The three main classes of our app is Menu, Calendar and Form, therefor we decided to select them for this section. 
 The CRC cards represents the responsibility and collaborations of each one.
+ 
+ ### UML diagram 
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/uml%20(2).png?raw=true" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/uml%20(2).png?raw=true" width="672" height="524" />
 
 ### State Chart
 

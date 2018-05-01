@@ -67,4 +67,4 @@ Communicating with the users:
 Standard modular javascript conventions
 
 ## Initial diagram
-![Project diagram](https://github.com/elchi28/Hostel-Harmony/raw/master/SE_project_diagram.png)
+![Project diagram](https://github.com/elchi28/Hostel-Harmony/blob/master/photos/SE_project_diagram.png?raw=true)

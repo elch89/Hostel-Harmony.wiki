@@ -56,4 +56,4 @@ Integration of components output objects with database
 # Web Application screen shots
 
 # Next iteration
-[iteration 3 -Extra Feats.](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3--Extra-Feats)
+[iteration 3 -Extra Feats.](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3--Extra-Features)

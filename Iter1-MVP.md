@@ -5,6 +5,8 @@
 - [Team goals](https://github.com/elchi28/Hostel-Harmony/wiki/Iter1-MVP#team-goals)
 - [Team roals](https://github.com/elchi28/Hostel-Harmony/wiki/Iter1-MVP#team-roals)
 - [Retrospective](https://github.com/elchi28/Hostel-Harmony/wiki/Iter1-MVP#retrospective)
+- [Client review](https://github.com/elchi28/Hostel-Harmony/wiki/Iter1-MVP#client-review)
+- [Learned from lessons](https://github.com/elchi28/Hostel-Harmony/wiki/Iter1-MVP#learned-from-lessons)
 - [Task Management](https://github.com/elchi28/Hostel-Harmony/wiki/Iter1-MVP#task-management)
 - [Code review](https://github.com/elchi28/Hostel-Harmony/wiki/Iter1-MVP#code-review)
 - [Estimation](https://github.com/elchi28/Hostel-Harmony/wiki/Iter1-MVP#estimated)
@@ -49,6 +51,13 @@ First priority is a system that works with required components, that will be adj
   - Take in individual needs, and try to assist  
 
 We estimate the whole project will be finished in due date of end of semester with current flow.
+
+## Client review
+Our client is very happy with progress and different extra features where requested optionally.
+
+## Learned from lessons
+- Git source control- was very important for the progress of the project, especially the git personal practice given as part of course.
+- Angular- we learned from practices the use of material library and npmjs website and firebase services for database/auth. 
 
 # Task management
 - [link](https://github.com/elchi28/Hostel-Harmony/projects) to Kanban board

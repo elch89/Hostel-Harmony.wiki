@@ -5,7 +5,7 @@
 - [Planning](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#iteration-2-planning)
 - [Screen shots](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#screen-shots)
 - [Team goals](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#team-goals)
-- [Team roals](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#team-roals)
+- [Team roles](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#team-roles)
 - [Retrospective](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#retrospective)
 - [Client review](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#client-review)
 - [Learned from lessons](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#learned-from-lessons)
@@ -31,8 +31,10 @@ before:
 
 after:
 # Team goals
-Integration of components output objects with database
-# Team roals
+- Integration of components 
+- Improve design, using initial design from documentation
+- Combine objects with database
+# Team roles
  
 # Retrospective
 ### Velocity

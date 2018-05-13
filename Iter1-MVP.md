@@ -24,19 +24,19 @@
 
 # Screen shots
 We have only after screenshots at the moment:
-<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/Capture.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/Capture.PNG" width="872" height="324" />
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/Capture.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/Capture.PNG" width="772" height="324" />
 # Team goals
 Make sure all current iteration features are integrated in the system.
 
 First priority is a system that works with required components, that will be adjusted in the following iterations to client needs. 
 # Team roals
-- _**Alon**_ - implement database via firebase
+- _**Alon**_ - implement database via firebase, scrum master
 - _**Wissam**_ - apply Auth service via firebase
 - _**Amit**_ - Apply calendar interface
-- _**Elchanan**_ - Forms implementation
+- _**Elchanan**_ - Forms implementation, documentation, team management
 # Retrospective
 ### Velocity
-- During the current iteration we encountered a few problems, that were fixed thanks to good team work, while sitting together as a group solved it.
+- During the current iteration we encountered a few problems, such as angular 2 knowledge issues, that were fixed thanks to good team work, while sitting together as a group solved it.
 - We had some trouble with using the authentication service of firebase, we havent solved it yet so the issue is added to iteration 2.
 - We have managed to merge all code of repository, accept the code of team member Wissam due to Auth not working yet. Instead we opened a branch just for him until issue is solved.
 - Most of wanted issues were done as expected (Auth not solved)
@@ -44,7 +44,8 @@ First priority is a system that works with required components, that will be adj
 - _**Improve:**_ 
   - Documentation in code
   - Synchronize design methods
-  - Design needs improvement
+  - Design needs improvement (next iteration goals)
+  - Angular understanding (can be solved with enough practice)
 - _**Preserve  **_ 
   - A better understanding of angular
   - More working together as a team, coding together physically
@@ -53,7 +54,7 @@ First priority is a system that works with required components, that will be adj
 We estimate the whole project will be finished in due date of end of semester with current flow.
 
 ## Client review
-Our client is very happy with progress and different extra features where requested optionally.
+Our client is very happy with progress and different extra features where requested as optional features.
 
 ## Learned from lessons
 - Git source control- was very important for the progress of the project, especially the git personal practice given as part of course.

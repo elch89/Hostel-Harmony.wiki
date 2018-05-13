@@ -1,9 +1,8 @@
+# Iteration 1 - start coding
 ## Table Of Content
-
-- [Planning](https://github.com/elchi28/Hostel-Harmony/wiki/Iter1-MVP#iteration-1-planning)
-- [Screen shots](https://github.com/elchi28/Hostel-Harmony/wiki/Iter1-MVP#screen-shots)
 - [Team goals](https://github.com/elchi28/Hostel-Harmony/wiki/Iter1-MVP#team-goals)
-- [Team roals](https://github.com/elchi28/Hostel-Harmony/wiki/Iter1-MVP#team-roals)
+- [Screen shots](https://github.com/elchi28/Hostel-Harmony/wiki/Iter1-MVP#screen-shots)
+- [Team roles](https://github.com/elchi28/Hostel-Harmony/wiki/Iter1-MVP#team-roles)
 - [Retrospective](https://github.com/elchi28/Hostel-Harmony/wiki/Iter1-MVP#retrospective)
 - [Client review](https://github.com/elchi28/Hostel-Harmony/wiki/Iter1-MVP#client-review)
 - [Learned from lessons](https://github.com/elchi28/Hostel-Harmony/wiki/Iter1-MVP#learned-from-lessons)
@@ -15,21 +14,22 @@
 
 
 
-# Iteration 1 planning
+
+# Team goals
+Make sure all current iteration features are integrated in the system.
 - Add calendar to project
 - Add login and Auth
 - Connect a data base to the project
 - Add first user (administrator)
 - Implement forms - add person, add event
 
+First priority is a system that works with required components, that will be adjusted in the following iterations to client needs. 
 # Screen shots
 We have only after screenshots at the moment:
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/Capture.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/Capture.PNG" width="772" height="324" />
-# Team goals
-Make sure all current iteration features are integrated in the system.
 
-First priority is a system that works with required components, that will be adjusted in the following iterations to client needs. 
-# Team roals
+
+# Team roles
 - _**Alon**_ - implement database via firebase, scrum master
 - _**Wissam**_ - apply Auth service via firebase
 - _**Amit**_ - Apply calendar interface

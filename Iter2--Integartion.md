@@ -1,10 +1,8 @@
-# Integrate system components, and adjust calendar
+#  Iteration 2 -Integrate system components, and adjust calendar
 
 ## Table Of Content
-
-- [Planning](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#iteration-2-planning)
-- [Screen shots](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#screen-shots)
 - [Team goals](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#team-goals)
+- [Screen shots](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#screen-shots)
 - [Team roles](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#team-roles)
 - [Retrospective](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#retrospective)
 - [Client review](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#client-review)
@@ -16,24 +14,20 @@
 - [Next Iteration Planning](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#next-iteration)
 
 
-
-# Iteration 2 planning
+# Team goals
 - Adjust calendar to client needs
 - Finish login and Auth
 - Feasibility check
 - Add events objects to calendar
-- Integration of components output objects with database
-- Improve design
-
+- Integration of components 
+- Improve design, using initial design from documentation
+- Combine objects with database
 # Screen shots
 before:
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/Capture.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/Capture.PNG" width="872" height="324" />
 
 after:
-# Team goals
-- Integration of components 
-- Improve design, using initial design from documentation
-- Combine objects with database
+
 # Team roles
  
 # Retrospective

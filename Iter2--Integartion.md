@@ -33,6 +33,9 @@ after:
 # Retrospective
 ### Velocity
 
+We had problems with extracting relevant data, without hashing, from firebase realtime database. 
+We changed to firebase firestore, and now everything is working as expected.
+
 ### Preserve and improve points
 
 

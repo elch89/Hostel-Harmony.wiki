@@ -1,4 +1,4 @@
-# Iteration 1 - start coding
+# Iteration 1 - Initialize website and components
 ## Table Of Content
 - [Team goals](https://github.com/elchi28/Hostel-Harmony/wiki/Iter1-MVP#team-goals)
 - [Screen shots](https://github.com/elchi28/Hostel-Harmony/wiki/Iter1-MVP#screen-shots)
@@ -70,7 +70,9 @@ For code review please check out our [release](https://github.com/elchi28/Hostel
 
 ## Estimated 
 2 weeks
-# Web Application screen shots
+# Web Application screen shots & Working site
+# **_[Link](https://hostel-harmony.firebaseapp.com/login) to working site_**
+
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/login.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/login.PNG" width="472" height="324" />
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/menu.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/menu.PNG" width="472" height="324" />
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/addStaff.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/addStaff.PNG" width="472" height="324" />

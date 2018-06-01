@@ -51,6 +51,11 @@ We changed to firebase firestore, and now everything is working as expected.
 
 ### Preserve and improve points
 
+* **Preserve**
+
+
+* **Improve**
+
 
 ## Client review
 

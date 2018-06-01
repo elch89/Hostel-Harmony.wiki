@@ -51,22 +51,22 @@ We changed to firebase firestore, and now everything is working as expected.
 
 ### Preserve and improve points
 
-* **Improve**
+- * **Improve**
 
-Documention in code
+ - - Documention in code
 
-Working speed - we need to pace up in the next Iterations, and we are going to work together (physically) to improve that.
+ - - Working speed - we need to pace up in the next Iterations, and we are going to work together (physically) to improve that.
 
 
 
 
 * **Preserve**
 
-More working together as a team, coding together physically. We preserved it from last iteration and we need to keep it.
+- - More working together as a team, coding together physically. We preserved it from last iteration and we need to keep it.
 
-Take in individual needs, and try to assist
+- - Take in individual needs, and try to assist
 
-Testing during development
+- - Testing during development
 
 ## Client review
 

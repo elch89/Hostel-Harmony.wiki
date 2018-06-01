@@ -82,6 +82,8 @@ We created a testing component and a designated testing page. We are testing the
 
 ## Code review
 
+For code review please check out our release v0.2 (will be available soon)
+
 ## Estimated 
 2 weeks
 # Web Application screen shots

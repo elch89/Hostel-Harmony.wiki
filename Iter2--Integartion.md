@@ -72,6 +72,9 @@ Testing during development
 
 ## Learned from lessons
 
+## Testing
+We created a testing component and a designated testing page. We are testing there mainly database functions and auth issues. Those checking included a check if the forms data is transferred successfuly to database and from database.
+
 # Task management
 - [link](https://github.com/elchi28/Hostel-Harmony/projects) to Kanban board
 

@@ -33,8 +33,21 @@ after:
 # Retrospective
 ### Velocity
 
-We had problems with extracting relevant data, without hashing, from firebase realtime database. 
+* We had problems with extracting relevant data, without hashing, from firebase realtime database. 
 We changed to firebase firestore, and now everything is working as expected.
+
+* We started to adjust the calendar to client needs, with Concurrent events, but we have some problem with it. We will fix it in the next iteration.
+
+* We completed the the auth implementation and login page. We also blocked all pages except login to users who are not logged in, but we need to improve it because now it's showing blank page.
+
+* Login page now shows an alert if the entered details are incorrect.
+
+* We added more needed forms, according to client demands, and improved our design.
+
+* Feasibility check implemention delayed to next iteration
+
+* Other wanted issues were done as excepted.
+
 
 ### Preserve and improve points
 

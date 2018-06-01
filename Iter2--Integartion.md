@@ -36,7 +36,7 @@ after:
 * We had problems with extracting relevant data, without hashing, from firebase realtime database. 
 We changed to firebase firestore, and now everything is working as expected.
 
-* We started to adjust the calendar to client needs, with Concurrent events, but we have some problem with it. We will fix it in the next iteration.
+* We started to adjust the calendar to client needs, with Concurrent events, but we have some problem with it. We will fix it and continue to adjust the calendar in the next iteration.
 
 * We completed the the auth implementation and login page. We also blocked all pages except login to users who are not logged in, but we need to improve it because now it's showing blank page.
 
@@ -57,7 +57,7 @@ We changed to firebase firestore, and now everything is working as expected.
 
    - - Working speed - we need to pace up in the next Iterations, and we are going to work together (physically) to improve that.
 
-- **Preserve**
+- __**Preserve**__
 
   - - More working together as a team, coding together physically. We preserved it from last iteration and we need to keep it.
 

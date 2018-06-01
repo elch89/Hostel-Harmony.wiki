@@ -52,6 +52,7 @@ We changed to firebase firestore, and now everything is working as expected.
 ### Preserve and improve points
 
 * **Improve**
+
 Documention in code
 
 Working speed - we need to pace up in the next Iterations, and we are going to work together (physically) to improve that.

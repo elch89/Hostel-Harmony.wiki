@@ -7,6 +7,7 @@
 - [Retrospective](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#retrospective)
 - [Client review](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#client-review)
 - [Learned from lessons](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#learned-from-lessons)
+- [Testing](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2--Integartion#testing)
 - [Task Management](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#task-management)
 - [Code review](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#code-review)
 - [Estimation](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#estimated)
@@ -29,7 +30,9 @@ before:
 after:
 
 # Team roles
+
 Wissam - finish login and auth
+
 Amit - Adjust Calendar
 
 

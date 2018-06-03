@@ -30,10 +30,13 @@ before:
 after:
 
 # Team roles
+- _**Elchanan**_ - More forms implementation, menu design, forms graphical design
 
-Wissam - finish login and auth
+- _**Wissam**_ - Finish login and auth
 
-Amit - Adjust Calendar
+- _**Amit**_ - Adjust Calendar, graphical design
+
+- _**Alon**_ - Server side code - implement database api, documentation
 
 
 # Retrospective

@@ -1,4 +1,4 @@
-#  Iteration 2 -Integrate system components, and adjust calendar
+#  Iteration 2 -Users Management 
 
 ## Table Of Content
 - [Team goals](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#team-goals)
@@ -16,6 +16,7 @@
 
 
 # Team goals
+- Integrate components
 - Adjust calendar to client needs
 - Finish login and Auth
 - Feasibility check
@@ -79,6 +80,9 @@ We changed to firebase firestore, and now everything is working as expected.
 ## Client review
 
 ## Learned from lessons
+* Testing - We learned about the importance of testing and about testing tools, which we will probally use at next iteration.
+
+* Firestore Management - We learned from other teams more about firestore which gave us smoother move from Realtime Database.
 
 ## Testing
 We created a testing component and a designated testing page. We are testing there mainly database functions and auth issues. Those checking included a check if the forms data is transferred successfuly to database and from database.

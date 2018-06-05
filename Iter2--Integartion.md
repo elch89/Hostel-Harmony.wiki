@@ -97,7 +97,7 @@ We created a testing component and a designated testing page. We are testing the
 
 ## Code review
 
-For code review please check out our release v0.2 (will be available soon)
+For code review please check out our [release](https://github.com/elchi28/Hostel-Harmony/releases/tag/v0.2) v0.2
 
 ## Estimated 
 2 weeks

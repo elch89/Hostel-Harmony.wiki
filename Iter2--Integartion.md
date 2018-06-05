@@ -26,9 +26,12 @@
 - Combine objects with database
 # Screen shots
 before:
+
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/Capture.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/Capture.PNG" width="872" height="324" />
 
 after:
+
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/iter2-screenshots/kanban.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/iter2-screenshots/kanban.PNG" width="872" height="324" />
 
 # Team roles
 - _**Elchanan**_ - More forms implementation, menu design, forms graphical design

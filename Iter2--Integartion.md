@@ -100,5 +100,21 @@ For code review please check out our release v0.2 (will be available soon)
 2 weeks
 # Web Application screen shots
 
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/iter2-screenshots/login.PNG?raw=true" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/iter2-screenshots/login.PNG?raw=true" />
+
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/iter2-screenshots/menu1.PNG?raw=true" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/iter2-screenshots/menu1.PNG?raw=true" />
+
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/iter2-screenshots/menu2.PNG?raw=true" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/iter2-screenshots/menu2.PNG?raw=true" />
+
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/iter2-screenshots/menu3.PNG?raw=true" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/iter2-screenshots/menu3.PNG?raw=true" />
+
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/iter2-screenshots/eval.PNG?raw=true" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/iter2-screenshots/eval.PNG?raw=true" />
+
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/iter2-screenshots/event.PNG?raw=true" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/iter2-screenshots/event.PNG?raw=true" />
+
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/iter2-screenshots/newRes.PNG?raw=true" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/iter2-screenshots/newRes.PNG?raw=true" />
+
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/iter2-screenshots/newStaff.PNG?raw=true" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/iter2-screenshots/newStaff.PNG?raw=true" />
+
 # Next iteration
 [iteration 3 -Extra Feats.](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3-Extra-Features)

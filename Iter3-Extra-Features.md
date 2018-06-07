@@ -1,4 +1,4 @@
-#  Iteration 3 -Integrate system components, and adjust calendar
+#  Iteration 3 -Extra Features
 
 ## Table Of Content
 - [Team goals](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#team-goals)
@@ -23,6 +23,7 @@
 - Add feature for adding external forms
 # Screen shots
 before:
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/Capture.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/Capture.PNG" width="872" height="324" />
 
 after:
 

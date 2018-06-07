@@ -1,4 +1,4 @@
-#  Iteration 2 - Users Management 
+#  Iteration 2 - User Management 
 In terms of - adding new user (resident/staff), adding new events/evaluation forms to relevant person
 
 ## Table Of Content

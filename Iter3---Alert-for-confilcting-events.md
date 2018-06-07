@@ -65,4 +65,4 @@ For code review please check out our release v0.5 (will be available soon)
 # Web Application screen shots
 
 # Next iteration
-[iteration 4](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4) 
+[iteration 4](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4---Get-a-working-product) 

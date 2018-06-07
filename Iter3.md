@@ -1,0 +1,68 @@
+#  Iteration 3 - Alert for confilcting events
+##### The user will be alerted if he will try to submit an event that collides with an existing event.
+
+## Table Of Content
+- [Team goals](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3#team-goals)
+- [Screen shots](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3#screen-shots)
+- [Team roles](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3#team-roles)
+- [Retrospective](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3#retrospective)
+- [Client review](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3#client-review)
+- [Learned from lessons](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3#learned-from-lessons)
+- [Testing](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3#testing)
+- [Task Management](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3#task-management)
+- [Code review](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3#code-review)
+- [Estimation](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3#estimated)
+- [Application screen shots](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3#web-application-screen-shots)
+- [Next Iteration Planning](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3#next-iteration)
+
+
+# Team goals
+Our main goal is that the client will get an alert for collision. 
+When adding a new event, the system will check that there is no collision with any other event for the relevant staff/resident, including the caretaker (in case of needed caretaker).
+
+**We also want to:**
+- Implement Feasibility check (collision related)
+- Finish calendar adjustments
+- Improve blocked pages system
+- Implement available caretakers
+- Add feature for adding external forms
+- Edit resident/staff personal data and events
+
+# Screen shots of our Kanban
+
+before:
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/Capture.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/Capture.PNG" width="872" height="324" />
+
+after:
+
+# Team roles
+
+
+# Retrospective
+### Velocity
+
+### Preserve and improve points
+
+## Client review
+
+## Learned from lessons
+
+## Testing
+
+### Testing Scenarios
+
+# Task management
+- [link](https://github.com/elchi28/Hostel-Harmony/projects) to Kanban board
+
+- [link](https://github.com/elchi28/Hostel-Harmony/milestone/3) to issues of current iteration - closed/open
+
+## Code review
+
+For code review please check out our release v0.5 (will be available soon)
+
+## Estimated 
+1 weeks
+# Web Application screen shots
+
+# Next iteration
+[iteration 4](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4) 

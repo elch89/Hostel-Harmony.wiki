@@ -81,4 +81,4 @@ For code review please check out our [release](https://github.com/elchi28/Hostel
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/event.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/event.PNG" width="472" height="324" />
 
 # Next iteration
-[iteration 2 -Integration](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2--Integartion)
+[iteration 2](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2--User-Management)

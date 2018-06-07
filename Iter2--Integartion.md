@@ -1,4 +1,5 @@
-#  Iteration 2 -Users Management 
+#  Iteration 2 - Users Management 
+In terms of - adding new user (resident/staff), adding new events/evaluation forms to relevant person
 
 ## Table Of Content
 - [Team goals](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#team-goals)
@@ -16,14 +17,19 @@
 
 
 # Team goals
+Our main goal is that the client will be able to add new users (resident/staff), add new events/evaluation forms to relevant person (users management).
+
+**We also want to:**
 - Integrate components
 - Adjust calendar to client needs
 - Finish login and Auth
-- Feasibility check
+- Implement Feasibility check
 - Add events objects to calendar
-- Integration of components 
+- Integrate components 
 - Improve design, using initial design from documentation
 - Combine objects with database
+- Transfer all forms successfully from the Database and vice versa
+
 # Screen shots
 before:
 
@@ -40,7 +46,7 @@ after:
 
 - _**Amit**_ - Adjust Calendar, graphical design
 
-- _**Alon**_ - Server side code - implement database api, documentation
+- _**Alon**_ - Server side code - implement database api, testing of DB-related issues, documentation
 
 
 # Retrospective
@@ -68,11 +74,9 @@ We changed to firebase firestore, and now everything is working as expected.
 
     - Documention in code
 
-   - Working speed - we need to pace up in the next Iterations, and we are going to work together (physically) to improve that.
+   - Working together (physically) more often - we found it quite useful, so we are going to work together more often.
 
 - _**Preserve:**_
-
-  - More working together as a team, coding together physically. We preserved it from last iteration and we need to keep it.
 
   - Take in individual needs, and try to assist
 
@@ -89,6 +93,40 @@ We changed to firebase firestore, and now everything is working as expected.
 
 ## Testing
 We created a testing component and a designated testing page. We are testing there mainly database functions and auth issues. Those checking included a check if the forms data is transferred successfuly to database and from database.
+Those checks are mainly with prints to the console, to see if the data is legit.
+
+### Testing Scenarios
+We also did some manual testings, such as:
+
+_**Scenario 1**_
+* Filled "new resident" form.  
+* Left few mandatory field blank and tried to submit.
+* Submit button was not clickable and we got a red line saying what's wrong. Then we filled all the mandatory fields, and clicked on submit again.
+* Went to firebase database admin site - and checked that the data passes successfully.
+* Pressed on all the roll-down menus, to see if the new resident appears in the residents name.
+
+_**Scenario 2**_
+* Filled "new staff" form.  
+* Left few mandatory field blank and tried to submit.
+* Submit button was not clickable and we got a red line saying what's wrong. Then we filled all the mandatory fields, and clicked on submit again.
+* Went to firebase database admin site - and checked that the data passes successfully.
+* Pressed on all the drop-down menus, to see if the new staff appears in the staff name.
+
+_**Scenario 3**_
+* Select a staff/resident at the "new event" drop-down menu.
+* Filled "new event" form.  
+* Left few mandatory field blank and tried to submit.
+* Submit button was not clickable and we got a red line saying what's wrong.
+* We filled all the mandatory fields, and clicked on submit again.
+* Went to firebase database admin site - and checked that the relevant staff/resident events got updated with the new event.
+
+_**Scenario 4**_
+* Filled evaluation form for a resident.  
+* Left few mandatory field blank and tried to submit.
+* Submit button was not clickable. Then we filled all the mandatory fields, and clicked on submit again.
+* Went to firebase database admin site - and checked that the data relevant resident evaluation forms got updated with the new evaulation.
+
+:heavy_check_mark: All tests were completed successfully :heavy_check_mark:
 
 # Task management
 - [link](https://github.com/elchi28/Hostel-Harmony/projects) to Kanban board

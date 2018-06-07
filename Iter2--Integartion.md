@@ -30,7 +30,7 @@ Our main goal is that the client will be able to add new users (resident/staff),
 - Combine objects with database
 - Transfer all forms successfully from the Database and vice versa
 
-# Screen shots
+# Screen shots of our Kanban
 before:
 
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/Capture.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/Capture.PNG" width="872" height="324" />

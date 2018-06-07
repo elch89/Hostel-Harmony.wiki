@@ -158,4 +158,4 @@ For code review please check out our [release](https://github.com/elchi28/Hostel
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/iter2-screenshots/newStaff.PNG?raw=true" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/iter2-screenshots/newStaff.PNG?raw=true" />
 
 # Next iteration
-[iteration 3 -Extra Feats.](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3-Extra-Features)
+[iteration 3](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3---Alert-for-confilcting-events)

@@ -2,18 +2,18 @@
 In terms of - adding new user (resident/staff), adding new events/evaluation forms to relevant person
 
 ## Table Of Content
-- [Team goals](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#team-goals)
-- [Screen shots](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#screen-shots)
-- [Team roles](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#team-roles)
-- [Retrospective](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#retrospective)
-- [Client review](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#client-review)
-- [Learned from lessons](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#learned-from-lessons)
-- [Testing](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2--Integartion#testing)
-- [Task Management](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#task-management)
-- [Code review](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#code-review)
-- [Estimation](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#estimated)
-- [Application screen shots](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#web-application-screen-shots)
-- [Next Iteration Planning](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2-Integartion#next-iteration)
+- [Team goals](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2--User-Management#team-goals)
+- [Screen shots](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2--User-Management#screen-shots)
+- [Team roles](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2--User-Management#team-roles)
+- [Retrospective](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2--User-Management#retrospective)
+- [Client review](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2--User-Management#client-review)
+- [Learned from lessons](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2--User-Management#learned-from-lessons)
+- [Testing](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2--User-Management#testing)
+- [Task Management](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2--User-Management#task-management)
+- [Code review](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2--User-Management#code-review)
+- [Estimation](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2--User-Management#estimated)
+- [Application screen shots](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2--User-Management#web-application-screen-shots)
+- [Next Iteration Planning](https://github.com/elchi28/Hostel-Harmony/wiki/Iter2--User-Management#next-iteration)
 
 
 # Team goals

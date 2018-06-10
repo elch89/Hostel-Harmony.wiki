@@ -86,6 +86,8 @@ We changed to firebase firestore, and now everything is working as expected.
 
 ## Client review
 
+Our client was very pleased with our progress and said that everything is looking good and he's anticipating to our next iteration in order to give us more comprehensive review.
+
 ## Learned from lessons
 * Testing - We learned about the importance of testing and about testing tools, which we will probally use at next iteration.
 

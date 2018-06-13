@@ -72,12 +72,11 @@ We divided all the tasks we needed to do to smaller parts, and the precise plann
 - Edit resident/staff personal data and events:
 
   The botton of "edit resident/staff" has been tested and functional and all the input gets saved to the system.
-- 
 
 - Scenario 2:
+- Add feature for adding external forms
+  in this feature you can uploud any file as an attachment as needed, everything is functional
 
--
--
 
 # Task management
 - [link](https://github.com/elchi28/Hostel-Harmony/projects) to Kanban board

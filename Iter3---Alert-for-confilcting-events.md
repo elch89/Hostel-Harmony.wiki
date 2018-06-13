@@ -37,7 +37,7 @@ after:
 
 # Working as a team
 
--View the iteration result. check what completed. Testing the iteration result and open issues on bugs. fixed the iteration result and make a list for iteration 4 
+- View the iteration result. check what completed. Testing the iteration result and open issues on bugs. fixed the iteration result and make a list for iteration 4 
 
 - In this iteration the team was divided into separate jobs, Each team member worked according to what was best in him And so it was the most effective.
 

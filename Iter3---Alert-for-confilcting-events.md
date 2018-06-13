@@ -53,8 +53,7 @@ after:
 ## Learned from lessons
 
 ## Testing
-
-### Testing Scenarios
+- Tests and repairs: we will make a sets of tests about our functions in the app Finish connecting all the data to the firebase.
 
 # Task management
 - [link](https://github.com/elchi28/Hostel-Harmony/projects) to Kanban board

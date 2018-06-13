@@ -48,14 +48,14 @@ after:
 - Firebase.
 
 ### Velocity
-
 - Strengths in this iteration:Very good teamwork. Extensive progress in the past week.
-- 
+
 ### Preserve and improve points
 
 ## Client review
 
 ## Learned from lessons
+We divided all the tasks we needed to do to smaller parts, and the precise planning helped us to work throughout the iteration. It also helped us to stay more on time then last iteration. We worked very hard on the third iteration of the project, in order to make the most of it and achieve high achievements. We worked until the last minute and without interruption, in order to finish all the tasks in time and to find all the possible bugs.
 
 ## Testing
 - Tests and repairs: we will make a sets of tests about our functions in the app Finish connecting all the data to the firebase.

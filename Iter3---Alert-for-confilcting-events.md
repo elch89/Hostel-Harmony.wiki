@@ -37,6 +37,8 @@ after:
 
 # Team roles
 
+# Process, Methods & Tools
+
 
 # Retrospective
 ### Velocity

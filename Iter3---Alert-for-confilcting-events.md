@@ -69,9 +69,10 @@ We divided all the tasks we needed to do to smaller parts, and the precise plann
 ### We also did some manual testings, such as:
 - Scenario 1:
 
--
+- Edit resident/staff personal data and events:
 
--
+  The botton of "edit resident/staff" has been tested and functional and all the input gets saved to the system.
+- 
 
 - Scenario 2:
 

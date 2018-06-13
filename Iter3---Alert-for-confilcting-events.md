@@ -47,7 +47,7 @@ after:
 
 # Retrospective
 ### Velocity
-## Strengths in this iteration: 
+# Strengths in this iteration: 
 - Strengths in this iteration:  Very good teamwork. Extensive progress in the past week.
 
 ### Preserve and improve points

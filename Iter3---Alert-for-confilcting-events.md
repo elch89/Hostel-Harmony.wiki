@@ -37,6 +37,8 @@ after:
 
 # Team roles
 
+- In this iteration the team was divided into separate jobs. Each team member worked according to what was best in him. And so it was the most effective.
+
 # Process, Methods & Tools
 - Angular2. 
 - Visual Studio Code.

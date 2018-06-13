@@ -41,7 +41,8 @@ after:
 
 
 # Retrospective
-# Process, Methods & Tools
+
+## Process, Methods & Tools
 - Angular2. 
 - Visual Studio Code.
 - Firebase.

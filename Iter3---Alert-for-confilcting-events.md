@@ -35,7 +35,7 @@ before:
 
 after:
 
-# Team roles
+# Working as a team
 
 - In this iteration the team was divided into separate jobs, Each team member worked according to what was best in him And so it was the most effective.
 
@@ -47,9 +47,9 @@ after:
 
 # Retrospective
 ### Velocity
-# Strengths in this iteration: 
-- Strengths in this iteration:  Very good teamwork. Extensive progress in the past week.
 
+- Strengths in this iteration:Very good teamwork. Extensive progress in the past week.
+- 
 ### Preserve and improve points
 
 ## Client review

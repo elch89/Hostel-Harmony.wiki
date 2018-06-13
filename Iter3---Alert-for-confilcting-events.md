@@ -38,6 +38,9 @@ after:
 # Team roles
 
 # Process, Methods & Tools
+- Angular2. 
+- Visual Studio Code.
+- Firebase.
 
 
 # Retrospective

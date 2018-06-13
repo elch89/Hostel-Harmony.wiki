@@ -67,15 +67,19 @@ We divided all the tasks we needed to do to smaller parts, and the precise plann
 
 ## Testing
 ### We also did some manual testings, such as:
-- Scenario 1:
+#### Scenario 1:
 
 - Edit resident/staff personal data and events:
 
   The botton of "edit resident/staff" has been tested and functional and all the input gets saved to the system.
 
-- Scenario 2:
+#### Scenario 2:
 - Add feature for adding external forms
   in this feature you can uploud any file as an attachment as needed, everything is functional
+#### Scenario 3:
+
+- Improve blocked pages system: 
+  if a person tries to open the page without a username or password, he will get a blocked page that wount let him into the website and will also send him back to the login page.  
 
 
 # Task management

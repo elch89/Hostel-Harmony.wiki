@@ -39,13 +39,13 @@ after:
 
 - In this iteration the team was divided into separate jobs, Each team member worked according to what was best in him And so it was the most effective.
 
+
+# Retrospective
 # Process, Methods & Tools
 - Angular2. 
 - Visual Studio Code.
 - Firebase.
 
-
-# Retrospective
 ### Velocity
 
 - Strengths in this iteration:Very good teamwork. Extensive progress in the past week.

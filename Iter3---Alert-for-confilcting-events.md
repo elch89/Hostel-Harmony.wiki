@@ -51,6 +51,12 @@ after:
 - Strengths in this iteration:Very good teamwork. Extensive progress in the past week.
 
 ### Preserve and improve points
+- Take in individual needs, and try to assist
+
+- Testing during development
+
+- pushing changed to git as soon as they are ready, and not delaying it to the end of iteration.
+
 
 ## Client review
 

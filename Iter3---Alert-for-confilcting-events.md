@@ -60,6 +60,7 @@ We made some changes to the calendar and it works great, there are little things
 
 ### Preserve and improve points
 #### Preserve :
+
 - Take in individual needs, and try to assist
 
 - Testing during development
@@ -67,7 +68,14 @@ We made some changes to the calendar and it works great, there are little things
 - pushing changed to git as soon as they are ready, and not delaying it to the end of iteration.
 
 #### improve :
-- Strengths in this iteration:Very good teamwork. Extensive progress in the past week.
+
+- Strengths in this iteration: Very good teamwor Extensive progress in the past week.
+
+- Using testing tools.
+
+- Attentive to the customer (synchronizing with him all the time)
+
+- Clear requirements
 
 ## Client review
 

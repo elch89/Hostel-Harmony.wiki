@@ -125,4 +125,8 @@ For code review please check out our release v0.5 (will be available soon)
 # Web Application screen shots
 https://github.com/elchi28/Hostel-Harmony/wiki/Iter2--User-Management#web-application-screen-shots
 # Next iteration
+- Finish all the issues.
+- Fix all the bugs.
+- Finish designing the app.
+- Send the app to the client.
 [Iteration 4](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4---Get-a-working-product) 

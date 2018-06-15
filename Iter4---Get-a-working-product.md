@@ -3,16 +3,16 @@
 
 ## Table Of Content
 - [Team goals](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4#team-goals)
-- [Screen shots](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4#screen-shots)
-- [Team roles](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4#team-roles)
-- [Retrospective](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4#retrospective)
-- [Client review](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4#client-review)
-- [Learned from lessons](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4#learned-from-lessons)
-- [Testing](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4#testing)
-- [Task Management](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4#task-management)
-- [Code review](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3#code-review)
-- [Estimation](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3#estimated)
-- [Application screen shots](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3#web-application-screen-shots)
+- [Screen shots](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4---Get-a-working-product#screen-shots-of-our-kanban)
+- [Team roles](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4---Get-a-working-product#team-roles)
+- [Retrospective](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4---Get-a-working-product#retrospective)
+- [Client review](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4---Get-a-working-product#client-review)
+- [Learned from lessons](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4---Get-a-working-product#learned-from-lessons)
+- [Testing](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4---Get-a-working-product#testing)
+- [Task Management](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4---Get-a-working-product#task-management)
+- [Code review](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4---Get-a-working-product#code-review)
+- [Estimation](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4---Get-a-working-product#estimated)
+- [Application screen shots](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4---Get-a-working-product#web-application-screen-shots)
 - [Next Iteration Planning](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3#next-iteration)
 
 
@@ -21,10 +21,18 @@ Our main goal is that the client will get an working product.
 We are going to do some final improvements and deep testing.
 
 **We also want to:**
-- todo
-- todo
-- todo
-- todo
+- Add general events from events form in to Recurring Events in calendar
+- Add Recurring Events to database
+- Finish calendar implementation
+- Final documentation editing (user manual)
+- Bug fixes
+- CSS editing
+- Testing
+- Finalize working product distribution (Copy rights, API key change, Password reset etc.)
+
+
+**If there is time**
+- implement caretaker availability (Satisfied by client requirements / A quick simple implementation) 
 
 # Screen shots of our Kanban
 

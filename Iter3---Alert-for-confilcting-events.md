@@ -51,6 +51,11 @@ after:
 
 ### Velocity
 
+- We have not completely finished implementing the calendar.
+We made some changes to the calendar and it works great, there are little things that did not come into effect because we did not have enough time.
+
+- 
+
 ### Preserve and improve points
 #### Preserve :
 - Take in individual needs, and try to assist

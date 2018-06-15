@@ -77,6 +77,8 @@ We made some changes to the calendar and it works great, there are little things
 
 - Clear requirements
 
+-Documention in code
+
 ## Client review
 
 ## Learned from lessons

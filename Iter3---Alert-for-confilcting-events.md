@@ -56,6 +56,8 @@ We made some changes to the calendar and it works great, there are little things
 
 - We added more needed forms, according to client demands, and improved our design
 
+- Check if there is conflict in adding an event and it works fine, stay check while adding guide to the system if conflict is created , and it will not be really effective because we do not have enough time to realize functionality
+
 ### Preserve and improve points
 #### Preserve :
 - Take in individual needs, and try to assist

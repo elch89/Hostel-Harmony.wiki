@@ -50,7 +50,6 @@ after:
 - Firebase.
 
 ### Velocity
-- Strengths in this iteration:Very good teamwork. Extensive progress in the past week.
 
 ### Preserve and improve points
 #### Preserve :
@@ -61,6 +60,7 @@ after:
 - pushing changed to git as soon as they are ready, and not delaying it to the end of iteration.
 
 #### improve :
+- Strengths in this iteration:Very good teamwork. Extensive progress in the past week.
 
 ## Client review
 

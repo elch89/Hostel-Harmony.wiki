@@ -38,6 +38,8 @@ We are going to do some final improvements and deep testing.
 
 before:
 
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/canban.png" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/canban.png" width="872" height="324" />
+
 after:
 
 # Team roles

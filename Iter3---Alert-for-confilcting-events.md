@@ -33,9 +33,9 @@ When adding a new event, the system will check that there is no collision with a
 before:
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/Capture.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/Capture.PNG" width="872" height="324" />
 
-after:<img src="https://github.com/elchi28/Hostel-Harmony/photos/canban.png data-canonical-src="https://github.com/elchi28/Hostel-Harmony/photos/canban.png" width="872" height="324" />
+after:
+<img src="https://github.com/elchi28/Hostel-Harmony/photos/canban.png" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/photos/canban.png" width="872" height="324" />
 
- Hostel-Harmony/photos/canban.png
 
 # Retrospective
 

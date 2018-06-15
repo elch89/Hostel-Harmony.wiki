@@ -75,7 +75,7 @@ We made some changes to the calendar and it works great, there are little things
 
 - Very good teamwor Extensive progress in the past week.
 
-- Using testing tools.
+- Using testing tools(In order to enable to test our application we have used firebase and angular)
 
 - Attentive to the customer (synchronizing with him all the time)
 

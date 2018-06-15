@@ -58,6 +58,9 @@ We made some changes to the calendar and it works great, there are little things
 
 - Check if there is conflict in adding an event and it works fine, stay check while adding guide to the system if conflict is created , and it will not be really effective because we do not have enough time to realize functionality
 
+- In this iteration the development process was complicated for us and took significantly more time that the second iteration. We managed to finish about 80% . Some features in this iteration still have to be improved and developed. Overall this iteration was really challenging but we think that we coped with the challenges on our best side.
+
+
 ### Preserve and improve points
 #### Preserve :
 

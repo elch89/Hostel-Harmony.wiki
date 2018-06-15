@@ -35,13 +35,6 @@ before:
 
 after:
 
-# Working as a team
-
-- View the iteration result. check what completed. Testing the iteration result and open issues on bugs. fixed the iteration result and make a list for iteration 4 
-
-- In this iteration the team was divided into separate jobs, Each team member worked according to what was best in him And so it was the most effective.
-
-
 # Retrospective
 
 ### Process, Methods & Tools
@@ -60,6 +53,15 @@ We made some changes to the calendar and it works great, there are little things
 
 - In this iteration the development process was complicated for us and took significantly more time that the second iteration. We managed to finish about 80% . Some features in this iteration still have to be improved and developed. Overall this iteration was really challenging but we think that we coped with the challenges on our best side.
 
+### Working as a team:
+
+- View the iteration result. check what completed. Testing the iteration result and open issues on bugs. fixed the iteration result and make a list for iteration 4 
+
+- In this iteration the team was divided into separate jobs, Each team member worked according to what was best in him And so it was the most effective.
+
+
+### Product Status Now:
+- We managed to read and write from the Fairbase. The design has improved. The customer is satisfied
 
 ### Preserve and improve points
 #### Preserve :

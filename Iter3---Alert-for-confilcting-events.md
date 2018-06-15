@@ -54,7 +54,7 @@ after:
 - We have not completely finished implementing the calendar.
 We made some changes to the calendar and it works great, there are little things that did not come into effect because we did not have enough time.
 
-- 
+- We added more needed forms, according to client demands, and improved our design
 
 ### Preserve and improve points
 #### Preserve :

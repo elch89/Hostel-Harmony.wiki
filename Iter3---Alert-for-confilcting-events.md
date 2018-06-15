@@ -71,8 +71,9 @@ We made some changes to the calendar and it works great, there are little things
 - pushing changed to git as soon as they are ready, and not delaying it to the end of iteration.
 
 #### improve :
+- Working as a team, most of the time together, proved itself really well in all aspects and saved us a lot of time not deal with issues that related to under knowledge. If somebody got stuck - one of our team members gave him an extra hand. Also, coping with bugs and fixing then as a team was really useful to our development experience and to the progress of the project. Worse to mention - during the iterations we learned how to use search engines really well - now we can find answers to questions that we have much faster that before - because of the experience that we gained from this course
 
-- Strengths in this iteration: Very good teamwor Extensive progress in the past week.
+- Very good teamwor Extensive progress in the past week.
 
 - Using testing tools.
 

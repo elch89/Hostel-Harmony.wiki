@@ -88,7 +88,7 @@ We made some changes to the calendar and it works great, there are little things
 
 ## Client review
 
-- Our client was very pleased with our progress and said that everything looks great,there are things that will not be implemented in conflicts Because we did not have enough time,he was less satisfied.
+- Our client was very pleased with our progress and said that everything looks great,there are things that will not be implemented in conflicts Because we did not have enough time,he understood.
 
 
 ## Learned from lessons

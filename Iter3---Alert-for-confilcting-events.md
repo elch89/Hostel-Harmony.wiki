@@ -98,20 +98,59 @@ We made some changes to the calendar and it works great, there are little things
 - We divided all the tasks we needed to do to smaller parts, and the precise planning helped us to work throughout the iteration. It also helped us to stay more on time then last iteration. We worked very hard on the third iteration of the project, in order to make the most of it and achieve high achievements. We worked until the last minute and without interruption, in order to finish all the tasks in time and to find all the possible bugs.
 
 ## Testing
-### We also did some manual testings, such as:
-#### Scenario 1:
+### We did some manual testings, such as:
 
-- Edit resident/staff personal data and events:
+_**Scenario 1**_
 
-  The botton of "edit resident/staff" has been tested and functional and all the input gets saved to the system.
+Edit resident/staff personal data:
 
-#### Scenario 2:
-- Add feature for adding external forms
-  in this feature you can uploud any file as an attachment as needed, everything is functional
-#### Scenario 3:
+* Seleced a staff from the menu
+* Pressed on "Edit" button. all the sections became editable.
+* Deleted personal info
+* Pressed on "Cancel" button
+* All the data returned to original data
+* Pressed again on Edit and changed the data.
+* Pressed on "Save" button.
+* Data changed on page and in DB.
 
-- Improve blocked pages system: 
-  if a person tries to open the page without a username or password, he will get a blocked page that wount let him into the website and will also send him back to the login page.  
+_On resident's profile, did the same with evaluation forms. its shows togther with personal data so it was in the same test_
+
+_**Scenario 2**_
+
+Cancel upload of a file 
+
+* Selected a resident/staff at "Add a file" menu
+* New popup apeared, with "select a file" button.
+* Pressed on "select a file". a new window appeard, for selecting a file.
+* Selected some generic file.
+* Pressed "cancel"
+* No file was upload to database.
+
+_**Scenario 3**_
+
+Upload a file to the system and delete it after upload
+
+* Selected a resident/staff at "Add a file" menu
+* New popup apeared, with "select a file" button.
+* Pressed on "select a file". a new window appeard, for selecting a file.
+* Selected some generic file.
+* Pressed on "Upload"
+* File was successfuly added to database.
+* Selected user profile and saw the new file in "Files" section.
+* Pressed on "Delete"
+* File was deleted
+
+_**Scenario 4**_
+
+ alert for conflicting event
+* Selected a resident on "Add an event" menu
+* Entered event date with an hour that conflict with an existing event, and filled other sections
+* Pressed on "submit an event"
+* Got an alert, saying there is a conflict and what I want to do - Save it anyway or cancle.
+* Pressed on "Cancle"
+* Event was NOT added.
+
+:heavy_check_mark: All tests were completed successfully :heavy_check_mark:
 
 
 # Task management

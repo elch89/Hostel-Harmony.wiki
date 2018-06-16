@@ -101,6 +101,9 @@ Those checks are mainly with prints to the console, to see if the data is legit.
 We also did some manual testings, such as:
 
 _**Scenario 1**_
+
+Add new resident
+
 * Filled "new resident" form.  
 * Left few mandatory field blank and tried to submit.
 * Submit button was not clickable and we got a red line saying what's wrong. Then we filled all the mandatory fields, and clicked on submit again.
@@ -108,6 +111,9 @@ _**Scenario 1**_
 * Pressed on all the roll-down menus, to see if the new resident appears in the residents name.
 
 _**Scenario 2**_
+
+Add new staff
+
 * Filled "new staff" form.  
 * Left few mandatory field blank and tried to submit.
 * Submit button was not clickable and we got a red line saying what's wrong. Then we filled all the mandatory fields, and clicked on submit again.
@@ -115,6 +121,9 @@ _**Scenario 2**_
 * Pressed on all the drop-down menus, to see if the new staff appears in the staff name.
 
 _**Scenario 3**_
+
+Add new Event
+
 * Select a staff/resident at the "new event" drop-down menu.
 * Filled "new event" form.  
 * Left few mandatory field blank and tried to submit.
@@ -123,6 +132,9 @@ _**Scenario 3**_
 * Went to firebase database admin site - and checked that the relevant staff/resident events got updated with the new event.
 
 _**Scenario 4**_
+
+Add new evaluation form
+
 * Filled evaluation form for a resident.  
 * Left few mandatory field blank and tried to submit.
 * Submit button was not clickable. Then we filled all the mandatory fields, and clicked on submit again.

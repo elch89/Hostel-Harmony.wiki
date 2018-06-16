@@ -120,8 +120,7 @@ We made some changes to the calendar and it works great, there are little things
 - [link](https://github.com/elchi28/Hostel-Harmony/milestone/3) to issues of current iteration - closed/open
 
 ## Code review
-
-For code review please check out our release v0.5 (will be available soon)
+For code review please check out our [release](https://github.com/elchi28/Hostel-Harmony/releases/tag/v0.3) v0.3
 
 ## Estimated 
 1 weeks

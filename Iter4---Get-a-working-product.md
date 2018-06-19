@@ -75,4 +75,4 @@ For code review please check out our release v1.0 (will be available soon)
 ## Estimated 
 1 weeks
 # Web Application screen shots
-<img src="https://github.com/amitJas/Hostel-Harmony/blob/master/photos/pic1.png" data-canonical-src="https://github.com/amitJas/Hostel-Harmony/blob/master/photos/canban.png" width="872" height="324" />
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/pic1.png" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/pic1.png" width="872" height="324" />

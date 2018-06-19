@@ -28,19 +28,25 @@ Explain how the product works, and make sure that all the information used for t
 - to check for final small bug 
 - security 
 - Testing
-
+- add event to the calendar from the "add Event" form
+- finish the User manual
 
 **If there is time**
 - to correct the order of the week from right to left
 
 # Team roles
-- to switch between the welcome header to the calendar user that we what to see his calendar \
-- to black the option to go back in the file from the url
-- clear all the testing code
+- to switch between the welcome header to the calendar user that we what to see his calendar - all
+- to black the option to go back in the file from the url - all 
+- clear all the testing code - all
+- Improved Login Functionality: If an offline user tries to enter any path - it will refer to a Login page rather than a blank page - all
+- design  - all
 
 # Retrospective
 ### Velocity
-* Improved Login Functionality: If an offline user tries to enter any path - it will refer to a Login page rather than a blank page
+- The transition between the types of view(week'day) caused problems in adding repeating events, but this was arranged by adding an HTML value
+- Towards the end, because everyone writes code in another section and creates checks of its own, many pieces of code are created in comments or irrelevant.
+In conclusion the team must add an ID to the checks , such as a name in the note or delete before you upload
+- If possible, it is better to check each new piece of code separately instead of saving a lot exactly to the end
 
 ### Preserve and improve points
 

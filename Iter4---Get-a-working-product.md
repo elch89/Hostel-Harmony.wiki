@@ -42,10 +42,14 @@ before:
 after:
 
 # Team roles
-- 
+- to switch between the welcome header to the calendar user that we what to see his calendar \
+- to black the option to go back in the file from the url
+- clear all the testing code
+
 # Retrospective
 ### Velocity
 * Improved Login Functionality: If an offline user tries to enter any path - it will refer to a Login page rather than a blank page
+
 ### Preserve and improve points
 
 ## Client review
@@ -55,7 +59,8 @@ He was really pleased with the functionality of the product but asked to talk ab
 ## Learned from lessons
 
 ## Testing
-
+- final tasting to all functionality of the product (add event ,add staff, see calendar...) 
+- 
 ### Testing Scenarios
 
 # Task management

@@ -1,4 +1,4 @@
-#  Iteration 4 - Get a working product
+#  Iteration 4 - Final Touch
 ##### Finilize the website and deliver a working product
 
 ## Table Of Content
@@ -17,22 +17,21 @@
 
 
 # Team goals
-Our main goal is that the client will get an working product.
-We are going to do some final improvements and deep testing.
+Submit to the customer a finished product.
+Explain how the product works, and make sure that all the information used for testing the product is replaced with the original customer data (login user, password...)
 
 **We also want to:**
-- Add general events from events form in to Recurring Events in calendar
-- Add Recurring Events to database
-- Finish calendar implementation
-- Final documentation editing (user manual)
-- Bug fixes
-- CSS editing
+- improve the product design   
+- add the "repeat event" to day view
+- to replace the WebAPI key of firebase before we give the prodcut to the client
+- to clear the code from all thing we do not need
+- to check for final small bug 
+- security 
 - Testing
-- Finalize working product distribution (Copy rights, API key change, Password reset etc.)
 
 
 **If there is time**
-- implement caretaker availability (Satisfied by client requirements / A quick simple implementation) 
+- to correct the order of the week from right to left
 
 # Screen shots of our Kanban
 
@@ -43,15 +42,16 @@ before:
 after:
 
 # Team roles
-
-
+- 
 # Retrospective
 ### Velocity
-
+* Improved Login Functionality: If an offline user tries to enter any path - it will refer to a Login page rather than a blank page
 ### Preserve and improve points
 
 ## Client review
-
+Unfortunately, our client will not be at the project presentation day at the college. Nevertheless, we have already set a meeting with him a week later to explain the product.
+Anyway we offered him to watch the product through firebase and try some of the latest version.
+He was really pleased with the functionality of the product but asked to talk about the design a bit.
 ## Learned from lessons
 
 ## Testing

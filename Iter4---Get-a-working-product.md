@@ -33,14 +33,6 @@ Explain how the product works, and make sure that all the information used for t
 **If there is time**
 - to correct the order of the week from right to left
 
-# Screen shots of our Kanban
-
-before:
-
-<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/canban.png" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/canban.png" width="872" height="324" />
-
-after:
-
 # Team roles
 - to switch between the welcome header to the calendar user that we what to see his calendar \
 - to black the option to go back in the file from the url
@@ -76,3 +68,11 @@ For code review please check out our release v1.0 (will be available soon)
 1 weeks
 # Web Application screen shots
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/pic1.png" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/pic1.png" width="872" height="324" />
+
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/pic2.png" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/pic2.png" width="872" height="324" />
+
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/pic3.png" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/pic3.png" width="872" height="324" />
+
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/pic4.png" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/pic4.png" width="872" height="324" />
+
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/pic5.png" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/pic5.png" width="872" height="324" />

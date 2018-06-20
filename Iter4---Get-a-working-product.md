@@ -13,7 +13,6 @@
 - [Code review](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4---Get-a-working-product#code-review)
 - [Estimation](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4---Get-a-working-product#estimated)
 - [Application screen shots](https://github.com/elchi28/Hostel-Harmony/wiki/Iter4---Get-a-working-product#web-application-screen-shots)
-- [Next Iteration Planning](https://github.com/elchi28/Hostel-Harmony/wiki/Iter3#next-iteration)
 
 
 # Team goals
@@ -34,6 +33,14 @@ Explain how the product works, and make sure that all the information used for t
 **If there is time**
 - to correct the order of the week from right to left
 
+# Screen shots of our kanban
+- before:
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/canban.png" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/canban.png" width="872" height="324" />
+
+- after:
+<img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/last-iter-capt.PNG" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/last-iter-capt.PNG" width="872" height="324" />
+
+
 # Team roles
 - to switch between the welcome header to the calendar user that we what to see his calendar - all
 - to black the option to go back in the file from the url - all 
@@ -44,18 +51,24 @@ Explain how the product works, and make sure that all the information used for t
 # Retrospective
 ### Velocity
 - The transition between the types of view(week'day) caused problems in adding repeating events, but this was arranged by adding an HTML value
+- We wanted to implement caretaker availability implementation, but we couldn't implement due to time limitations, risk was assessed and we decided not to implement it
+
+Overall progress was very good and most of the iteration goals were done.
+### Preserve and improve points
+_**preserve**_
+- Team work
+- Testing while development and unit testing
+**_improve_**
 - Towards the end, because everyone writes code in another section and creates checks of its own, many pieces of code are created in comments or irrelevant.
 In conclusion the team must add an ID to the checks , such as a name in the note or delete before you upload
 - If possible, it is better to check each new piece of code separately instead of saving a lot exactly to the end
-
-### Preserve and improve points
-
+- Use more Automated testing
 ## Client review
 Unfortunately, our client will not be at the project presentation day at the college. Nevertheless, we have already set a meeting with him a week later to explain the product.
 Anyway we offered him to watch the product through firebase and try some of the latest version.
 He was really pleased with the functionality of the product but asked to talk about the design a bit.
 ## Learned from lessons
-
+Automation tools, which we did not get to use due to time limit. Gave us a good idea how to use them
 ## Testing
 - final tasting to all functionality of the product (add event ,add staff, see calendar...) 
 - 
@@ -64,11 +77,11 @@ He was really pleased with the functionality of the product but asked to talk ab
 # Task management
 - [link](https://github.com/elchi28/Hostel-Harmony/projects) to Kanban board
 
-- [link](https://github.com/elchi28/Hostel-Harmony/milestone/3) to issues of current iteration - closed/open
+- [link](https://github.com/elchi28/Hostel-Harmony/milestone/5) to issues of current iteration - closed/open
 
 ## Code review
 
-For code review please check out our release v1.0 (will be available soon)
+For code review please check out our release [v1.0](https://github.com/elchi28/Hostel-Harmony/releases/tag/v1.0) 
 
 ## Estimated 
 1 weeks
@@ -84,13 +97,14 @@ For code review please check out our release v1.0 (will be available soon)
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/pic5.png" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/pic5.png" width="872" height="324" />
 
 
+
 # Project Summery
 ## Delivery
 This project is delivered as following:
 - Website is available at URL: https://hostel-harmony.firebaseapp.com
 
   _Note: Login is by user email and password that is delivered to client_
-- Code and documentation is available in open source website https://github.com/elchi28/Hostel-Harmony
+- Code and documentation is available in open source code website https://github.com/elchi28/Hostel-Harmony
 ## Retrospective
 Our general retrospective points is as followed:
 1. **Team work-** During project development we have learned how important is team work and good team work

@@ -82,3 +82,45 @@ For code review please check out our release v1.0 (will be available soon)
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/pic4.png" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/pic4.png" width="872" height="324" />
 
 <img src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/pic5.png" data-canonical-src="https://github.com/elchi28/Hostel-Harmony/blob/master/photos/pic5.png" width="872" height="324" />
+
+
+# Project Summery
+## Delivery
+This project is delivered as following:
+- Website is available at URL: https://hostel-harmony.firebaseapp.com
+
+  _Note: Login is by user email and password that is delivered to client_
+- Code and documentation is available in open source website https://github.com/elchi28/Hostel-Harmony
+## Retrospective
+Our general retrospective points is as followed:
+1. **Team work-** During project development we have learned how important is team work and good team work
+   results good project. The main factor of good team work is working together on code physically and listening to 
+   individual needs.  Helping one another in weak spots, and giving the maximum to help solve problem, is an important
+   part of effective team work. 
+   To sum up our team was very successful in executing the above
+2. Research- Each team member realized how important it is using different tools online to solve coding problems.
+   It might be a time consuming method, but it is a very effective learning method for us as software engineer students 
+3. **Documentation -** Is a very integral part of our project, or any. Such as making coherent documentation on github pages
+   helped us know what are the goals that are needed to be achieved in project lifetime.
+
+   Another type of documentation is in code notes, which unfortunately was not implemented as good as expected. We 
+   understand now how important it is for a good project.
+4. **Client review -** We learned how important it is to keep a ongoing communication channel with the client, making sure
+   standards and requirements are filled at the most effective way. Sometimes couldn't be done due to constraints of team 
+   and client.
+5. **GIT version control -** Overall a very important and helpful tool for our team work in the current project. it took us some time to get used to it, but eventually filled our expectations.
+6. **Testing, testing and more testing... -** Due to time limitation, we didn't do enough testing as wanted. Our method was
+   testing on development individually, was very helpful, but is not fault proof. But we understand how important it is 
+   for a working program and lesson learned for future projects.
+7. **Risk assessment -** Overall our primary risk assessment was accurate. During the project we encountered many setbacks 
+   that effected our work flow. certain issues were resolved briefly or pushed to future iteration. One or more issues, 
+   after considering importance, were canceled, this was expected to happen.  
+
+To conclude, overall we are very satisfied with what we achieved in the project life cycle, and with this course sylabus.
+
+We have learned a lot about:  team work value, better coding, and all the above points.
+
+This project gave us good perspective on future work as software developers, preparing us for real life similar
+projects. 
+We used helpful tools and had a good experience with Agile programming methods simulating real life programming methods. 
+**Overall - our satisfaction is very high from the course**

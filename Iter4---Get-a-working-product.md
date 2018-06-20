@@ -74,6 +74,35 @@ Automation tools, which we did not get to use due to time limit. Gave us a good 
 - 
 ### Testing Scenarios
 
+_**Scenario 1**_
+
+Add new recurring event
+
+* Entered to "Add an Event" from
+* Choose activity type "General". A new section appeard with frequency infromation.
+* Filled frequency information (By month/week/day and time)
+* Filled other required fields and pressed on Submit.
+* Went to firebase database admin site - and checked that the data passes successfully.
+* Checked also at the event of the residents - no new event added, just like we expected.
+* Went to main page - all the recurring events appeard. 
+
+_**Scenario 2**_
+
+Edit evaluation form
+
+* Seleced a resident from the menu
+* Went to "Evaluation" section
+* Pressed on "Edit" button. all the sections became editable.
+* Deleted some fields
+* Pressed on "Cancel" button
+* All the data returned to original data
+* Pressed again on Edit and changed the data.
+* Pressed on "Save" button.
+* Data changed on page and in DB.
+
+:heavy_check_mark: All tests were completed successfully :heavy_check_mark:
+
+
 # Task management
 - [link](https://github.com/elchi28/Hostel-Harmony/projects) to Kanban board
 
